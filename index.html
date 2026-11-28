@@ -127,7 +127,7 @@
         }
 
         /* ==========================================
-           RESEARCH INTERESTS
+           RESEARCH & DEVELOPMENT INTERESTS
            ========================================== */
 
         .research-tags {
@@ -169,12 +169,16 @@
             gap: 8px;
         }
 
-        /* Two-column layout */
-
         .link-list.compact {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 8px;
+        }
+
+        /* Full-width button inside a two-column grid */
+
+        .link-list.compact .full-width {
+            grid-column: 1 / -1;
         }
 
         /* ==========================================
@@ -245,10 +249,6 @@
             min-height: 64px;
             padding: 10px 12px;
             gap: 8px;
-        }
-
-        .compact .link-content {
-            min-width: 0;
         }
 
         .compact .link-title {
@@ -476,7 +476,7 @@
             </p>
 
             <div class="research-tags"
-                 aria-label="Research interests">
+                 aria-label="Research and development interests">
 
                 <span class="tag">HCI</span>
                 <span class="tag">XR</span>
@@ -523,8 +523,6 @@
 
         <div id="dynamic-links"></div>
 
-        <!-- Screen reader notifications -->
-
         <div id="copy-status"
              class="sr-only"
              role="status"
@@ -561,7 +559,6 @@
          *
          * 各サービスのURLを管理します。
          * URLが空欄の項目は自動的に非表示になります。
-         *
          */
 
         const LINKS = {
@@ -586,7 +583,18 @@
 
             researchmap: "",
 
-            // Social media
+            // Games & Creative
+
+            itch:
+                "https://aritakelab.itch.io/",
+
+            steam:
+                "https://steamcommunity.com/profiles/76561199107303164/",
+
+            note:
+                "https://note.com/aritakelab",
+
+            // Social Media
 
             x:
                 "https://twitter.com/aritake4ya",
@@ -618,9 +626,6 @@
          * ==========================================
          * USERNAMES
          * ==========================================
-         *
-         * ボタンに表示するユーザー名・アカウントID
-         *
          */
 
         const USERNAMES = {
@@ -628,31 +633,26 @@
             // Research & Professional
 
             orcid: "0009-0004-9907-0558",
-
             github: "AritakeLAB",
-
             googleScholar: "Yuki Aritake",
-
             linkedin: "Yuki Aritake",
-
             researchmap: "Yuki Aritake",
 
-            // Social media
+            // Games & Creative
+
+            itch: "AritakeLAB",
+            steam: "AritakeLAB",
+            note: "Yuki Aritake / 有竹 祐樹",
+
+            // Social Media
 
             x: "@aritake4ya",
-
             instagram: "yuki_aritake",
-
             discord: "aritakelab",
-
             facebook: "Aritake4ya",
-
             youtube: "@AritakeLAB",
-
             tiktok: "@yuki_aritake",
-
             threads: "@yuki_aritake",
-
             bluesky: "aritakelab.bsky.social"
 
         };
@@ -686,7 +686,6 @@
             },
 
             // RESEARCH & PROFESSIONAL
-            // Two-column layout
 
             {
                 title: "RESEARCH & PROFESSIONAL",
@@ -732,8 +731,40 @@
                 ]
             },
 
+            // GAMES & CREATIVE
+
+            {
+                title: "GAMES & CREATIVE",
+
+                compact: true,
+
+                items: [
+                    {
+                        title: "itch.io",
+                        description: USERNAMES.itch,
+                        icon: "fa-brands fa-itch-io",
+                        color: "#fa5c5c",
+                        url: LINKS.itch
+                    },
+                    {
+                        title: "Steam",
+                        description: USERNAMES.steam,
+                        icon: "fa-brands fa-steam",
+                        color: "#171a21",
+                        url: LINKS.steam
+                    },
+                    {
+                        title: "note",
+                        description: USERNAMES.note,
+                        icon: "fa-solid fa-pen-to-square",
+                        color: "#222222",
+                        url: LINKS.note,
+                        fullWidth: true
+                    }
+                ]
+            },
+
             // SOCIAL MEDIA
-            // Ordered by frequency of use
 
             {
                 title: "SOCIAL MEDIA",
@@ -838,7 +869,6 @@
                         '<i class="fa-solid fa-check" aria-hidden="true"></i>';
 
                     button.classList.add("copied");
-
                     button.title = "Copied!";
 
                     document.getElementById("copy-status")
@@ -850,7 +880,6 @@
                             '<i class="fa-regular fa-copy" aria-hidden="true"></i>';
 
                         button.classList.remove("copied");
-
                         button.title = "Copy email address";
 
                         document.getElementById("copy-status")
@@ -859,8 +888,6 @@
                     }, 2000);
 
                 } catch (error) {
-
-                    // Clipboard APIが利用できない場合
 
                     window.prompt(
                         "Copy email address:",
@@ -888,6 +915,10 @@
             link.className = "link-button";
             link.href = item.url;
 
+            if (item.fullWidth) {
+                link.classList.add("full-width");
+            }
+
             // External links
 
             if (!item.url.startsWith("mailto:")) {
@@ -911,8 +942,6 @@
             const content = document.createElement("div");
 
             content.className = "link-content";
-
-            // Service name
 
             const title = document.createElement("span");
 
@@ -988,29 +1017,21 @@
 
             if (activeItems.length === 0) return;
 
-            // Section
-
             const sectionElement =
                 document.createElement("section");
 
             sectionElement.className = "link-section";
-
-            // Section heading
 
             const heading = document.createElement("h2");
 
             heading.className = "section-title";
             heading.textContent = section.title;
 
-            // Link list
-
             const list = document.createElement("div");
 
             list.className = section.compact
                 ? "link-list compact"
                 : "link-list";
-
-            // Generate each link
 
             activeItems.forEach(item => {
 
