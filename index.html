@@ -8,7 +8,7 @@
     <title>Yuki Aritake | XR Researcher & Game Producer</title>
 
     <meta name="description"
-          content="Yuki Aritake — XR Researcher and Game Producer exploring bird embodiment through VR, wind haptics, and embodied interaction.">
+          content="Yuki Aritake — XR Researcher and Game Producer exploring avian embodiment through VR, wind haptics, and game development.">
 
     <meta name="theme-color" content="#f8fafc">
 
@@ -238,7 +238,7 @@
         }
 
         /* ==========================================
-           COMPACT SOCIAL MEDIA BUTTONS
+           COMPACT LINK BUTTONS
            ========================================== */
 
         .compact .link-button {
@@ -467,11 +467,11 @@
             </p>
 
             <p class="tagline">
-                「鳥になる」体験をVRと風で創る。
+                「鳥になる」体験をVRと風で創る
 
                 <span lang="en">
                     Creating the experience of becoming
-                    a bird through VR and wind.
+                    a bird through VR and wind
                 </span>
             </p>
 
@@ -481,7 +481,8 @@
                 <span class="tag">HCI</span>
                 <span class="tag">XR</span>
                 <span class="tag">Wind Haptics</span>
-                <span class="tag">Embodiment</span>
+                <span class="tag">Avian Embodiment</span>
+                <span class="tag">Game Development</span>
 
             </div>
 
@@ -558,7 +559,7 @@
          * LINK SETTINGS
          * ==========================================
          *
-         * 各サービスのURL・ユーザー名を管理します。
+         * 各サービスのURLを管理します。
          * URLが空欄の項目は自動的に非表示になります。
          *
          */
@@ -569,22 +570,21 @@
 
             email: "aritakelab@gmail.com",
 
-            // Research
+            // Research & Professional
 
-            orcid: "https://orcid.org/0009-0004-9907-0558",
+            orcid:
+                "https://orcid.org/0009-0004-9907-0558",
+
+            github:
+                "https://github.com/AritakeLAB",
 
             googleScholar:
                 "https://scholar.google.com/citations?user=FNjxO9kAAAAJ",
 
-            researchmap: "",
-
-            // Professional
-
             linkedin:
                 "https://www.linkedin.com/in/yuki-aritake-7560b0365/",
 
-            github:
-                "https://github.com/AritakeLAB",
+            researchmap: "",
 
             // Social media
 
@@ -597,11 +597,11 @@
             discord:
                 "https://discord.com/users/727798814345265243",
 
-            youtube:
-                "https://www.youtube.com/@AritakeLAB",
-
             facebook:
                 "https://www.facebook.com/Aritake4ya",
+
+            youtube:
+                "https://www.youtube.com/@AritakeLAB",
 
             tiktok:
                 "https://www.tiktok.com/@yuki_aritake",
@@ -625,11 +625,19 @@
 
         const USERNAMES = {
 
+            // Research & Professional
+
             orcid: "0009-0004-9907-0558",
+
+            github: "AritakeLAB",
+
+            googleScholar: "Yuki Aritake",
 
             linkedin: "Yuki Aritake",
 
-            github: "AritakeLAB",
+            researchmap: "Yuki Aritake",
+
+            // Social media
 
             x: "@aritake4ya",
 
@@ -637,9 +645,9 @@
 
             discord: "aritakelab",
 
-            youtube: "@AritakeLAB",
-
             facebook: "Aritake4ya",
+
+            youtube: "@AritakeLAB",
 
             tiktok: "@yuki_aritake",
 
@@ -678,9 +686,12 @@
             },
 
             // RESEARCH & PROFESSIONAL
+            // Two-column layout
 
             {
                 title: "RESEARCH & PROFESSIONAL",
+
+                compact: true,
 
                 items: [
                     {
@@ -691,18 +702,18 @@
                         url: LINKS.orcid
                     },
                     {
+                        title: "GitHub",
+                        description: USERNAMES.github,
+                        icon: "fa-brands fa-github",
+                        color: "#24292f",
+                        url: LINKS.github
+                    },
+                    {
                         title: "Google Scholar",
-                        description: "Publications & Citations",
+                        description: USERNAMES.googleScholar,
                         icon: "fa-solid fa-graduation-cap",
                         color: "#4285f4",
                         url: LINKS.googleScholar
-                    },
-                    {
-                        title: "researchmap",
-                        description: "Research Activities",
-                        icon: "fa-solid fa-book-open",
-                        color: "#0077cc",
-                        url: LINKS.researchmap
                     },
                     {
                         title: "LinkedIn",
@@ -712,16 +723,17 @@
                         url: LINKS.linkedin
                     },
                     {
-                        title: "GitHub",
-                        description: USERNAMES.github,
-                        icon: "fa-brands fa-github",
-                        color: "#24292f",
-                        url: LINKS.github
+                        title: "researchmap",
+                        description: USERNAMES.researchmap,
+                        icon: "fa-solid fa-book-open",
+                        color: "#0077cc",
+                        url: LINKS.researchmap
                     }
                 ]
             },
 
             // SOCIAL MEDIA
+            // Ordered by frequency of use
 
             {
                 title: "SOCIAL MEDIA",
@@ -751,18 +763,18 @@
                         url: LINKS.discord
                     },
                     {
-                        title: "YouTube",
-                        description: USERNAMES.youtube,
-                        icon: "fa-brands fa-youtube",
-                        color: "#ff0000",
-                        url: LINKS.youtube
-                    },
-                    {
                         title: "Facebook",
                         description: USERNAMES.facebook,
                         icon: "fa-brands fa-facebook",
                         color: "#1877f2",
                         url: LINKS.facebook
+                    },
+                    {
+                        title: "YouTube",
+                        description: USERNAMES.youtube,
+                        icon: "fa-brands fa-youtube",
+                        color: "#ff0000",
+                        url: LINKS.youtube
                     },
                     {
                         title: "TikTok",
