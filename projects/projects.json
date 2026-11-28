@@ -1,0 +1,140 @@
+[
+  {
+    "id": "glide",
+    "title": "GLIDE",
+    "subtitle": "Multi-Channel Wind Display Separating Self-Motion and Environmental Airflow",
+    "category": "research",
+    "year": 2026,
+    "image": "../assets/projects/glide.webp",
+    "tags": [
+      "HCI",
+      "XR",
+      "Wind Haptics"
+    ],
+    "description": {
+      "ja": "自己運動風と環境風を物理的に分離して提示するマルチチャネル風覚提示システム。",
+      "en": "A multi-channel wind display that physically separates self-motion-induced airflow from environmental airflow."
+    },
+    "highlights": [
+      "SIGGRAPH Asia 2026 — Emerging Technologies"
+    ],
+    "links": [
+      {
+        "title": "ACM Digital Library",
+        "description": "Publication & DOI",
+        "url": "https://doi.org/10.1145/3829251.3839411",
+        "icon": "fa-solid fa-file-lines",
+        "color": "#0077cc"
+      },
+      {
+        "title": "Project Resources",
+        "description": "Paper, Videos, Images & Additional Materials",
+        "url": "https://drive.google.com/drive/folders/1zDERGTXE1viNAi8rPOh1LmngIkPDg-ij?usp=drive_link",
+        "icon": "fa-brands fa-google-drive",
+        "color": "#4285f4"
+      }
+    ]
+  },
+  {
+    "id": "hayatsubasa",
+    "title": "Hayatsubasa",
+    "subtitle": "ハヤツバサ",
+    "category": "game",
+    "year": 2025,
+    "image": "../assets/projects/hayatsubasa.webp",
+    "tags": [
+      "VR Game",
+      "Bird Flight",
+      "Avian Embodiment"
+    ],
+    "description": {
+      "ja": "羽ばたけ！飛び込め！鳥になれ！！ 身体動作と風を組み合わせたVR鳥飛行ゲーム。",
+      "en": "Flap, Dive, Become a Bird! An embodied VR bird flight game combining physical flapping gestures and wind feedback."
+    },
+    "highlights": [
+      "Tokyo Game Show 2025",
+      "Game Pit Tokyo 2026 — Grand Prize"
+    ],
+    "links": [
+      {
+        "title": "Official Website",
+        "description": "Project Website",
+        "url": "https://mkmlab.net/TGS/2025/team/team01/team01M6.html",
+        "icon": "fa-solid fa-globe",
+        "color": "#0077cc"
+      },
+      {
+        "title": "Steam",
+        "description": "Store Page",
+        "url": "https://store.steampowered.com/app/4009830/%E3%83%8F%E3%83%A4%E3%83%84%E3%83%90%E3%82%B5/",
+        "icon": "fa-brands fa-steam",
+        "color": "#171a21"
+      },
+      {
+        "title": "Press Kit",
+        "description": "Media & Promotional Materials",
+        "url": "https://drive.google.com/drive/folders/1TlodDju58yymaVtHjDi47eZtorox0FcY",
+        "icon": "fa-brands fa-google-drive",
+        "color": "#4285f4"
+      },
+      {
+        "title": "Game Creators Koshien",
+        "description": "Game Parade / みんなのゲームパレード",
+        "url": "https://gameparade.creators-guild.com/works/2981",
+        "icon": "fa-solid fa-trophy",
+        "color": "#d97706"
+      }
+    ]
+  },
+  {
+    "id": "torima-headbang",
+    "title": "TORIMA HEADBANG",
+    "subtitle": "トリマヘドバン",
+    "category": "game",
+    "year": 2026,
+    "image": "../assets/projects/torima-headbang.webp",
+    "tags": [
+      "VR Game",
+      "Rhythm Action",
+      "Game Jam"
+    ],
+    "description": {
+      "ja": "鳥×ヘドバン×スケートボードのVRリズムアクションゲーム。",
+      "en": "A physically expressive VR rhythm action game combining birds, headbanging, and skateboarding."
+    },
+    "highlights": [
+      "BitSummit PUNCH Game Jam 2026 — Student GameJam Award",
+      "Tokyo Game Show 2026"
+    ],
+    "links": [
+      {
+        "title": "itch.io",
+        "description": "Play & Download",
+        "url": "https://bitsummit-gamejam.itch.io/bsgj2026-torima-headbang-e02",
+        "icon": "fa-brands fa-itch-io",
+        "color": "#fa5c5c"
+      },
+      {
+        "title": "X (Twitter)",
+        "description": "Official Account",
+        "url": "https://x.com/TorimaHeadbang",
+        "icon": "fa-brands fa-x-twitter",
+        "color": "#111"
+      },
+      {
+        "title": "Press Kit",
+        "description": "Media & Promotional Materials",
+        "url": "https://drive.google.com/drive/folders/1exxlnAPNzWT2viRdxwjx9gvxVxI6kZYN",
+        "icon": "fa-brands fa-google-drive",
+        "color": "#4285f4"
+      },
+      {
+        "title": "Game Creators Koshien",
+        "description": "Game Parade / みんなのゲームパレード",
+        "url": "https://gameparade.creators-guild.com/works/work-20261107-119/",
+        "icon": "fa-solid fa-trophy",
+        "color": "#d97706"
+      }
+    ]
+  }
+]
