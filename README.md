@@ -1,33 +1,63 @@
 # AritakeLAB.github.io
 
-Personal website and project hub of Yuki Aritake (有竹 祐樹), XR Researcher & Game Producer, Master's Student in Media Science at Tokyo University of Technology.
+Personal website and portfolio of Yuki Aritake (有竹 祐樹).
 
-> Creating the experience of becoming a bird through VR and wind
+> **Game Developer & VR/HCI Researcher**  
+> Creating the experience of becoming a bird through VR and wind.
 
-- [Home](https://aritakelab.github.io/)
-- [Projects](https://aritakelab.github.io/projects/)
-- [Portfolio](https://sites.google.com/view/yuki-aritake/home)
+## Pages
 
-## Project links
+- [Home](https://aritakelab.github.io/) — compact link hub for portfolio, projects, research profiles, creative platforms and social accounts.
+- [Projects](https://aritakelab.github.io/projects/) — research and game project archive.
+- [Full Portfolio](https://aritakelab.github.io/portfolio/) — complete profile, publications, presentations, exhibitions, awards, media, qualifications and services.
 
-- [GLIDE](https://aritakelab.github.io/projects/#glide)
-- [Hayatsubasa](https://aritakelab.github.io/projects/#hayatsubasa)
-- [TORIMA HEADBANG](https://aritakelab.github.io/projects/#torima-headbang)
+The Home page intentionally remains a link hub. It does not contain a large achievements or highlights section. Existing destinations (ORCID, GitHub, Google Scholar, LinkedIn, itch.io, Steam, note, X, Instagram, Discord, Facebook, YouTube, TikTok, Threads and Bluesky) are retained; ViViViT is also linked.
 
-## Maintenance / 更新方法
+## Content management
 
-Edit `projects/projects.json` to add, reorder or update projects and links. Each project needs a unique `id`, `title` and `category`. Optional fields include `subtitle`, `year`, `image`, `imageAlt`, `tags`, `description` (`ja` and `en`), `highlights` and `links`. Each link has `title`, `description`, `url`, `icon` and `color`. Empty URLs and items with `visible: false` are hidden, but remain publicly readable in the repository. Never put confidential information in the JSON.
+The website is static HTML/CSS/JavaScript and uses JSON as its content source. You can update information without editing page layout:
 
-Place project images in `assets/projects/` as `glide.webp`, `hayatsubasa.webp`, and `torima-headbang.webp` (16:9 recommended). Missing images show placeholders. Other image formats can be used by changing `image` in the JSON.
+| Content | Data file |
+|---|---|
+| Game and research project cards | `projects/projects.json` |
+| Profile, biography, education, publications, presentations, exhibitions, awards, media, qualifications and services | `portfolio/portfolio.json` |
+| Shared visual design for Projects and Full Portfolio | `assets/css/site.css` |
 
-For local testing, run `python -m http.server 8000` from the repository root and open `http://localhost:8000/`. Opening the HTML directly via `file://` may prevent JSON loading.
+The top-level `index.html` is intentionally a small hand-maintained link hub. Update its role and affiliation text when those change, but keep its contact and external-link sections intact.
 
-Deploy using GitHub Pages from the repository root. Built with HTML, CSS, JavaScript and Font Awesome (CDN).
+To add or update a project, edit `projects/projects.json`. Each project should have a unique `id`, `title` and `category` (`research` or `game`). Optional fields include `year`, `image`, `imageAlt`, `team`, `role`, `tags`, `description` (`ja` / `en`), `highlights`, and `links`.
+
+To add a new presentation, exhibition, award, media feature, qualification or service, edit the corresponding array in `portfolio/portfolio.json`. Keep dates explicit when known; use a note such as `開催日記載なし` rather than guessing a date. Links are optional. The selected highlights in the full portfolio prioritize SIGGRAPH Asia, Game Creators Koshien and BitSummit. Game Pit Tokyo remains in the detailed awards and event records, not among the primary highlights.
+
+Place project images in `assets/projects/`. Keep the repository’s existing `assets/projects/` image files. Recommended ratio is 16:9. Missing images display a placeholder.
+
+## Local preview
+
+From the repository root:
+
+```bash
+python -m http.server 8000
+```
+
+Then open:
+
+- `http://localhost:8000/`
+- `http://localhost:8000/projects/`
+- `http://localhost:8000/portfolio/`
+
+Do not open the Projects or Full Portfolio HTML files directly with `file://`; those pages load their JSON data using `fetch()`.
+
+## Deployment
+
+Publish from the repository root using GitHub Pages. Changes are reflected after the next Pages deployment.
+
+Built with HTML, CSS, JavaScript, JSON and Font Awesome (CDN).
 
 ## Contact
 
-- [Email](mailto:aritakelab@gmail.com)
-- [ORCID](https://orcid.org/0009-0004-9907-0558)
-- [Google Scholar](https://scholar.google.com/citations?user=FNjxO9kAAAAJ)
+- Email: [aritakelab@gmail.com](mailto:aritakelab@gmail.com)
+- GitHub: [AritakeLAB](https://github.com/AritakeLAB)
+- ORCID: [0009-0004-9907-0558](https://orcid.org/0009-0004-9907-0558)
+- Google Scholar: [Profile](https://scholar.google.com/citations?user=FNjxO9kAAAAJ)
 
 © 2026 Yuki Aritake

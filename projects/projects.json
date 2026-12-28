@@ -6,29 +6,50 @@
     "category": "research",
     "year": 2026,
     "image": "../assets/projects/glide.webp",
+    "imageAlt": "GLIDE wind haptics system demonstration",
+    "team": "Tokyo University of Technology",
+    "role": "First Author / Researcher / System Developer",
     "tags": [
       "HCI",
       "XR",
-      "Wind Haptics"
+      "Wind Haptics",
+      "Avian Embodiment"
     ],
     "description": {
-      "ja": "自己運動風と環境風を物理的に分離して提示するマルチチャネル風覚提示システム。",
-      "en": "A multi-channel wind display that physically separates self-motion-induced airflow from environmental airflow."
+      "ja": "自己運動によって生じる風と、周囲の環境を表現する風を独立した2つの風チャネルで提示するマルチチャネル風覚提示システム。ユーザーはアホウドリとなってVR空間を飛行し、風を触覚的なナビゲーション情報として利用する。",
+      "en": "A multi-channel wind display that separates self-motion-induced airflow from environmental airflow using two independent wind channels. Users embody an albatross and navigate invisible wind structures through touch in VR."
     },
     "highlights": [
-      "SIGGRAPH Asia 2026 — Emerging Technologies"
+      "SIGGRAPH Asia 2026 — Emerging Technologies paper publication",
+      "SIGGRAPH Asia 2026 — Interactive demonstration exhibition",
+      "SIGGRAPH Asia 2026 — Emerging Technologies Talk 2 (oral presentation)",
+      "IPSJ Interaction 2026 — Demo presentation"
     ],
     "links": [
       {
-        "title": "ACM Digital Library",
-        "description": "Publication & DOI",
+        "title": "ACM Digital Library / DOI",
+        "description": "Paper publication",
         "url": "https://doi.org/10.1145/3829251.3839411",
         "icon": "fa-solid fa-file-lines",
         "color": "#0077cc"
       },
       {
+        "title": "Interaction 2026",
+        "description": "Japanese conference paper",
+        "url": "https://www.interaction-ipsj.org/proceedings/2026/data/bib/2A01.html",
+        "icon": "fa-solid fa-book-open",
+        "color": "#0077cc"
+      },
+      {
+        "title": "Interaction 2026 PDF",
+        "description": "Paper",
+        "url": "https://www.interaction-ipsj.org/proceedings/2026/data/pdf/2A01.pdf",
+        "icon": "fa-solid fa-file-pdf",
+        "color": "#dc2626"
+      },
+      {
         "title": "Project Resources",
-        "description": "Paper, Videos, Images & Additional Materials",
+        "description": "Paper, videos, images and additional materials",
         "url": "https://drive.google.com/drive/folders/1zDERGTXE1viNAi8rPOh1LmngIkPDg-ij?usp=drive_link",
         "icon": "fa-brands fa-google-drive",
         "color": "#4285f4"
@@ -38,51 +59,63 @@
   {
     "id": "hayatsubasa",
     "title": "Hayatsubasa",
-    "subtitle": "ハヤツバサ",
+    "subtitle": "ハヤツバサ — 羽ばたけ！飛び込め！鳥になれ！！",
     "category": "game",
     "year": 2025,
     "image": "../assets/projects/hayatsubasa.webp",
+    "imageAlt": "Hayatsubasa embodied VR bird flight game",
+    "team": "クロウバー",
+    "role": "Project Lead / Producer / Programmer / Voice Actor",
     "tags": [
       "VR Game",
       "Bird Flight",
-      "Avian Embodiment"
+      "Avian Embodiment",
+      "Quest 3"
     ],
     "description": {
-      "ja": "羽ばたけ！飛び込め！鳥になれ！！ 身体動作と風を組み合わせたVR鳥飛行ゲーム。",
-      "en": "Flap, Dive, Become a Bird! An embodied VR bird flight game combining physical flapping gestures and wind feedback."
+      "ja": "うちわ型コントローラーと風を組み合わせ、言語不要で直感的に鳥になれることを目指した体感型VRフライトゲーム。身体動作と風覚提示を組み合わせ、鳥として空を飛ぶ体験を制作。",
+      "en": "An embodied VR bird-flight game combining intuitive uchiwa controllers and physical wind feedback, designed to let players become a bird without language."
     },
     "highlights": [
-      "Tokyo Game Show 2025",
-      "Game Pit Tokyo 2026 — Grand Prize"
+      "Game Creators Koshien 2025 — Finalist; Grand Prize Honorable Mention, NTT DOCOMO Award, Toshifumi Nakabayashi Award",
+      "TV Tokyo 'いいｅｅｅｅｅパーク' — featured February 22, 2026",
+      "Tokyo Game Show 2025 and multiple indie-game events"
     ],
     "links": [
       {
-        "title": "Official Website",
-        "description": "Project Website",
+        "title": "Project Website",
+        "description": "TGS 2025 project page",
         "url": "https://mkmlab.net/TGS/2025/team/team01/team01M6.html",
         "icon": "fa-solid fa-globe",
         "color": "#0077cc"
       },
       {
         "title": "Steam",
-        "description": "Store Page",
-        "url": "https://store.steampowered.com/app/4009830/%E3%83%8F%E3%83%A4%E3%83%84%E3%83%90%E3%82%B5/",
+        "description": "Store page",
+        "url": "https://store.steampowered.com/app/4009830/",
         "icon": "fa-brands fa-steam",
         "color": "#171a21"
       },
       {
         "title": "Press Kit",
-        "description": "Media & Promotional Materials",
+        "description": "Media and promotional materials",
         "url": "https://drive.google.com/drive/folders/1TlodDju58yymaVtHjDi47eZtorox0FcY",
         "icon": "fa-brands fa-google-drive",
         "color": "#4285f4"
       },
       {
         "title": "Game Creators Koshien",
-        "description": "Game Parade / みんなのゲームパレード",
+        "description": "Game Parade entry",
         "url": "https://gameparade.creators-guild.com/works/2981",
         "icon": "fa-solid fa-trophy",
         "color": "#d97706"
+      },
+      {
+        "title": "X / Project account",
+        "description": "Hayatsubasa updates",
+        "url": "https://x.com/Hayatsubasa_tut",
+        "icon": "fa-brands fa-x-twitter",
+        "color": "#111111"
       }
     ]
   },
@@ -93,47 +126,325 @@
     "category": "game",
     "year": 2026,
     "image": "../assets/projects/torima-headbang.webp",
+    "imageAlt": "TORIMA HEADBANG bird-themed VR rhythm action game",
+    "team": "鳥蛮族",
+    "role": "Project Lead / Producer / Programmer / Sound / Voice Actor",
     "tags": [
       "VR Game",
       "Rhythm Action",
-      "Game Jam"
+      "Game Jam",
+      "Birds"
     ],
     "description": {
-      "ja": "鳥×ヘドバン×スケートボードのVRリズムアクションゲーム。",
-      "en": "A physically expressive VR rhythm action game combining birds, headbanging, and skateboarding."
+      "ja": "鳥×ヘドバン×スケートボードを組み合わせたVRリズムアクションゲーム。4人チームで制作し、プログラミングを担当。BitSummit Game Jamでの受賞後、GG祭や東京ゲームショウなどへ出展。",
+      "en": "A VR rhythm-action game combining birds, headbanging and skateboarding. Created by a four-person team; responsible for programming, production and project leadership."
     },
     "highlights": [
-      "BitSummit PUNCH Game Jam 2026 — Student GameJam Award",
-      "Tokyo Game Show 2026"
+      "BitSummit Game Jam 2026 — STUDENT GAMEJAM AWARD",
+      "TikTok for Gaming GG祭2026 — award-winning game showcase, August 2026",
+      "Tokyo Game Show 2026 — exhibition with new music and sound effects",
+      "Featured by Mogura VR News, 4Gamer, Niconico News and BS Asahi"
     ],
     "links": [
       {
         "title": "itch.io",
-        "description": "Play & Download",
+        "description": "Play and download",
         "url": "https://bitsummit-gamejam.itch.io/bsgj2026-torima-headbang-e02",
         "icon": "fa-brands fa-itch-io",
         "color": "#fa5c5c"
       },
       {
-        "title": "X (Twitter)",
-        "description": "Official Account",
+        "title": "X / Project account",
+        "description": "Official updates",
         "url": "https://x.com/TorimaHeadbang",
         "icon": "fa-brands fa-x-twitter",
-        "color": "#111"
+        "color": "#111111"
       },
       {
         "title": "Press Kit",
-        "description": "Media & Promotional Materials",
+        "description": "Media and promotional materials",
         "url": "https://drive.google.com/drive/folders/1exxlnAPNzWT2viRdxwjx9gvxVxI6kZYN",
         "icon": "fa-brands fa-google-drive",
         "color": "#4285f4"
       },
       {
         "title": "Game Creators Koshien",
-        "description": "Game Parade / みんなのゲームパレード",
+        "description": "Game Parade entry",
         "url": "https://gameparade.creators-guild.com/works/work-20261107-119/",
         "icon": "fa-solid fa-trophy",
         "color": "#d97706"
+      },
+      {
+        "title": "Mogura VR News",
+        "description": "Hands-on report",
+        "url": "https://www.moguravr.com/torima-headbang-report/",
+        "icon": "fa-solid fa-newspaper",
+        "color": "#0077cc"
+      },
+      {
+        "title": "4Gamer",
+        "description": "Play report",
+        "url": "https://www.4gamer.net/games/044/G104472/20260921042/",
+        "icon": "fa-solid fa-newspaper",
+        "color": "#0077cc"
+      },
+      {
+        "title": "Niconico News",
+        "description": "TGS live broadcast",
+        "url": "https://live.nicovideo.jp/watch/lv351411369#33:13",
+        "icon": "fa-solid fa-video",
+        "color": "#d97706"
+      },
+      {
+        "title": "BS Asahi",
+        "description": "Virtual Scope — TGS feature",
+        "url": "https://youtu.be/xL_kLZOXi3I?si=buQirSUG4NSe69QI",
+        "icon": "fa-brands fa-youtube",
+        "color": "#dc2626"
+      }
+    ]
+  },
+  {
+    "id": "mr-matsudas-cyber-highway",
+    "title": "Mr.Matsuda’s Cyber Highway",
+    "subtitle": "個人制作ゲーム",
+    "category": "game",
+    "year": 2021,
+    "team": "Solo",
+    "role": "Solo Developer",
+    "tags": [
+      "HSP3",
+      "Solo Development"
+    ],
+    "description": {
+      "ja": "HSPプログラムコンテスト2021に応募した個人制作ゲーム。",
+      "en": "A solo-developed game submitted to the HSP Program Contest 2021."
+    },
+    "highlights": [
+      "HSP Program Contest 2021 — Student Award"
+    ],
+    "links": [
+      {
+        "title": "HSP Program Contest",
+        "description": "作品情報",
+        "url": "https://dev.onionsoft.net/seed/info.ax?id=2072",
+        "icon": "fa-solid fa-globe",
+        "color": "#0077cc"
+      }
+    ]
+  },
+  {
+    "id": "17-mai-no-hanabira",
+    "title": "17まいのはなびら",
+    "subtitle": "個人制作ゲーム",
+    "category": "game",
+    "year": 2022,
+    "team": "Solo",
+    "role": "Solo Developer",
+    "tags": [
+      "HSP3",
+      "Solo Development"
+    ],
+    "description": {
+      "ja": "HSPプログラムコンテスト2022に応募した個人制作ゲーム。",
+      "en": "A solo-developed game submitted to the HSP Program Contest 2022."
+    },
+    "highlights": [
+      "HSP Program Contest 2022 — Student Award"
+    ],
+    "links": [
+      {
+        "title": "Video",
+        "description": "作品紹介動画",
+        "url": "https://youtu.be/YHmqHhdaoVE",
+        "icon": "fa-brands fa-youtube",
+        "color": "#dc2626"
+      }
+    ]
+  },
+  {
+    "id": "cybuya-hub",
+    "title": "Cybuya.Hub",
+    "subtitle": "STYLY XR project",
+    "category": "game",
+    "year": 2024,
+    "team": "Team 1",
+    "role": "Project Lead",
+    "tags": [
+      "XR",
+      "STYLY"
+    ],
+    "description": {
+      "ja": "CREATIVE JAM ✕ THE CITYで制作したチーム作品。",
+      "en": "A team project created for CREATIVE JAM × THE CITY."
+    },
+    "highlights": [
+      "CREATIVE JAM × THE CITY — November 24, 2024"
+    ],
+    "links": [
+      {
+        "title": "STYLY Gallery",
+        "description": "作品ページ",
+        "url": "https://gallery.styly.cc/scene/194b39fe-65a9-4cfe-a40a-9670896ac17e",
+        "icon": "fa-solid fa-globe",
+        "color": "#0077cc"
+      },
+      {
+        "title": "Event",
+        "description": "CREATIVE JAM × THE CITY",
+        "url": "https://www.404shibuya.tokyo/event/creativejamthecity/",
+        "icon": "fa-solid fa-calendar",
+        "color": "#64748b"
+      }
+    ]
+  },
+  {
+    "id": "natures-birdian",
+    "title": "Nature’s Birdian",
+    "subtitle": "Team Cyberd",
+    "category": "game",
+    "year": 2025,
+    "team": "Cyberd",
+    "role": "Project Lead / Programmer",
+    "tags": [
+      "Game Jam",
+      "Birds"
+    ],
+    "description": {
+      "ja": "チームCyberdで制作したゲーム。Game Pit Tokyo 2025で投票2位。",
+      "en": "A team game developed with Cyberd; placed second by vote at Game Pit Tokyo 2025."
+    },
+    "highlights": [
+      "Game Pit Tokyo 2025 — Voting 2nd Place",
+      "Game³ 2025"
+    ],
+    "links": [
+      {
+        "title": "Game Creators Koshien",
+        "description": "作品ページ",
+        "url": "https://gameparade.creators-guild.com/works/2895",
+        "icon": "fa-solid fa-globe",
+        "color": "#0077cc"
+      },
+      {
+        "title": "Game Pit Tokyo",
+        "description": "Event report",
+        "url": "https://gamepit.tokyo/#report",
+        "icon": "fa-solid fa-trophy",
+        "color": "#d97706"
+      }
+    ]
+  },
+  {
+    "id": "bubbly-de-show",
+    "title": "バブリー DE SHOW",
+    "subtitle": "Team 昭和百年",
+    "category": "game",
+    "year": 2025,
+    "team": "昭和百年",
+    "role": "Producer / Programmer",
+    "tags": [
+      "Global Game Jam",
+      "Game Jam"
+    ],
+    "description": {
+      "ja": "Global Game Jam 2025で東京工科大学チーム「昭和百年」と制作した作品。",
+      "en": "A game created with team Showa Hyakunen at Global Game Jam 2025."
+    },
+    "highlights": [
+      "Global Game Jam 2025"
+    ],
+    "links": [
+      {
+        "title": "Global Game Jam",
+        "description": "作品ページ",
+        "url": "https://globalgamejam.org/games/2025/hafuri-de-show-6",
+        "icon": "fa-solid fa-globe",
+        "color": "#0077cc"
+      }
+    ]
+  },
+  {
+    "id": "mokk-n-roll",
+    "title": "もっくんろーる",
+    "subtitle": "Team Cyberd",
+    "category": "game",
+    "year": 2025,
+    "team": "Cyberd",
+    "role": "Project Lead / Programmer",
+    "tags": [
+      "Game Jam"
+    ],
+    "description": {
+      "ja": "マーベラスゲームジャム2025で制作したチーム作品。",
+      "en": "A team project created for Marvelous Game Jam 2025."
+    },
+    "highlights": [
+      "Marvelous Game Jam 2025 — Runner-up"
+    ],
+    "links": [
+      {
+        "title": "Marvelous Game Jam",
+        "description": "作品ページ",
+        "url": "https://gamejam.marv.jp/project/202503/cyberd/",
+        "icon": "fa-solid fa-globe",
+        "color": "#0077cc"
+      }
+    ]
+  },
+  {
+    "id": "feather-beyond",
+    "title": "Feather Beyond",
+    "subtitle": "An introspective RPG about loss and acceptance",
+    "category": "game",
+    "team": "Team production",
+    "role": "Lead Narrative Designer / Artist / Game Designer",
+    "tags": [
+      "RPG",
+      "Narrative Design",
+      "Birds"
+    ],
+    "description": {
+      "ja": "喪失と受容をテーマにした内省的なRPG。チーム制作でシナリオ・アート・ゲームデザインを担当。",
+      "en": "An introspective RPG about loss and acceptance. Responsible for narrative direction, art and game design."
+    },
+    "highlights": [],
+    "links": [
+      {
+        "title": "itch.io",
+        "description": "作品ページ",
+        "url": "https://odysseus-games.itch.io/feather-beyond",
+        "icon": "fa-brands fa-itch-io",
+        "color": "#fa5c5c"
+      }
+    ]
+  },
+  {
+    "id": "blend-in-get-out",
+    "title": "Blend in, get out",
+    "subtitle": "Team Dr. Beak Studio",
+    "category": "game",
+    "year": 2026,
+    "team": "Dr. Beak Studio",
+    "role": "Project Lead / Programmer",
+    "tags": [
+      "Global Game Jam",
+      "Game Jam"
+    ],
+    "description": {
+      "ja": "Global Game Jam 2026で東京工科大学チーム「Dr. Beak Studio」と制作した作品。",
+      "en": "A game developed with Dr. Beak Studio at Global Game Jam 2026."
+    },
+    "highlights": [
+      "Global Game Jam 2026"
+    ],
+    "links": [
+      {
+        "title": "Global Game Jam",
+        "description": "作品ページ",
+        "url": "https://globalgamejam.org/games/2026/dr-beak-studio-0",
+        "icon": "fa-solid fa-globe",
+        "color": "#0077cc"
       }
     ]
   }

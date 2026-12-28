@@ -1,0 +1,768 @@
+{
+  "profile": {
+    "name": "Yuki ARITAKE",
+    "nameJa": "有竹 祐樹",
+    "reading": "ありたけ ゆうき / ARITAKE, Yuki",
+    "age": "23（2026年12月現在）",
+    "role": "Game Developer & VR/HCI Researcher",
+    "roleJa": "ゲーム開発者・VR/HCI研究者",
+    "tagline": "「鳥になる」体験をVRと風で創る",
+    "taglineEn": "Creating the experience of becoming a bird through VR and wind.",
+    "affiliation": "東京工科大学大学院 バイオ・情報メディア研究科 博士前期課程 メディアサイエンス専攻 修士1年",
+    "affiliationEn": "Graduate School of Bionics, Computer and Media Sciences, Department of Media Science, Tokyo University of Technology",
+    "interests": [
+      "「鳥になること」の研究",
+      "ゲーム制作",
+      "XR / VR / HCI",
+      "鳥"
+    ],
+    "skills": [
+      "Unreal Engine 5",
+      "Unity",
+      "HSP3",
+      "Arduino",
+      "AviUtl",
+      "Retro Music Editor"
+    ],
+    "bioJa": [
+      "ゲームを作ること、研究すること、鳥になることが大好きです。「鳥になる」体験をVRと風で創ることを目指しています。",
+      "東京工科大学大学院 バイオ・情報メディア研究科 メディアサイエンス専攻 博士前期課程1年の有竹祐樹です。ゲーム開発とインタラクション研究を軸に、「鳥になる」体験をVRと風で創ることを目指しています。学士・修士一貫早期修了プログラムを利用し、学部課程を3.5年で修了しました。",
+      "高校時代からSDGsをテーマとしたゲーム開発や学会発表を経験し、ゲームの社会的影響力と教育的可能性を実感しました。大学では多数の制作チームでプロジェクトリードやプロデューサーを務め、「鳥になること」の探求、XR技術、ゲーム制作に取り組んでいます。",
+      "体感型VRフライトゲーム『ハヤツバサ』では、プロジェクトリード兼プロデューサー・プランナー・プログラマー・ボイスアクターとしてプロジェクトを牽引しました。本作はゲームクリエイター甲子園2025でファイナリストに選出され、総合賞 佳作、NTTドコモ賞、中林寿文賞を受賞しました。展示会でプレイヤーに直接体験してもらい、その反応やフィードバックを次の開発につなげることも大切にしています。",
+      "ゲーム開発では『TORIMA HEADBANG』も手がけ、BitSummit Game Jam 2026でSTUDENT GAMEJAM AWARDを受賞しました。その後、TikTok for Gaming GG祭2026や東京ゲームショウ2026に出展し、Mogura VR News、4Gamer、ニコニコニュース、BS朝日などで作品を紹介していただきました。『ハヤツバサ』もテレビ東京「いいｅｅｅｅｅパーク」で紹介されました。",
+      "学術面では、行為主体感と環境実在感の両立に向けたマルチチャネル風覚提示システム『GLIDE』を研究しています。HMDに取り付けたファンと外部の大型ファンを用いて、自分の移動による風と周囲の環境を表現する風を分離して提示するシステムです。情報処理学会インタラクション2026でのデモ発表に続き、SIGGRAPH Asia 2026 Emerging Technologiesに論文が採択され、クアラルンプールでのデモ展示とEmerging Technologies Talkでの口頭プレゼンテーションを行いました。",
+      "技術面では、UnityやUnreal Engineを用いた3Dゲーム開発を主軸に、VR・ARコンテンツ開発、Arduinoを用いたデバイス制作、宣伝用の2D素材や動画制作まで幅広く手がけています。タイのシラパコーン大学での国際交流ワークショップや、ドイツ・メキシコの学生との長期ゲームジャムなど、国内外のチームで制作・発表を経験してきました。",
+      "いつの日か鳥になる未来を創るために、研究者とクリエイターの両方の視点から、人々に新しい「羽ばたき」の体験を届けていきます。"
+    ],
+    "bioEn": "I am a game developer and VR/HCI researcher at Tokyo University of Technology. My work explores how VR, wind haptics and embodied interaction can create the experience of becoming a bird. Alongside research on multi-channel wind displays, I lead and develop indie game projects, bringing prototypes to exhibitions and audiences in Japan and abroad.",
+    "highlights": [
+      {
+        "title": "SIGGRAPH Asia 2026 – Emerging Technologies",
+        "detail": "GLIDE 論文採択・インタラクティブデモ展示・口頭プレゼンテーション",
+        "url": "https://doi.org/10.1145/3829251.3839411"
+      },
+      {
+        "title": "ゲームクリエイター甲子園2025",
+        "detail": "『ハヤツバサ』ファイナリスト・総合賞 佳作・NTTドコモ賞・中林寿文賞",
+        "url": "https://gameparade.creators-guild.com/works/2981"
+      },
+      {
+        "title": "BitSummit PUNCH / Game Jam 2026",
+        "detail": "『TORIMA HEADBANG』STUDENT GAMEJAM AWARD",
+        "url": "https://bitsummit.org/%e3%80%8cbitsummit-punch%e3%80%8d%e3%82%a2%e3%83%af%e3%83%bc%e3%83%89%e5%8f%97%e8%b3%9e%e4%bd%9c%e5%93%81%e7%99%ba%e8%a1%a8%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-%e4%bd%b5%e3%81%9b%e3%81%a6/"
+      },
+      {
+        "title": "TV & Media Features",
+        "detail": "テレビ東京・BS朝日・ニコニコニュース・Mogura VR News・4Gamer"
+      },
+      {
+        "title": "インタラクション2026",
+        "detail": "GLIDE デモ発表",
+        "url": "https://www.interaction-ipsj.org/proceedings/2026/data/bib/2A01.html"
+      }
+    ]
+  },
+  "education": [
+    {
+      "period": "令和2年4月 – 令和5年3月",
+      "school": "東京都立多摩科学技術高等学校",
+      "detail": "入学・卒業"
+    },
+    {
+      "period": "令和5年4月 – 令和8年9月",
+      "school": "東京工科大学 メディア学部",
+      "detail": "入学・卒業（学士・修士一貫早期修了プログラムにより3.5年で修了）"
+    },
+    {
+      "period": "令和8年9月 – 現在",
+      "school": "東京工科大学大学院 メディアサイエンス専攻",
+      "detail": "博士前期課程 入学・在籍（修士1年）"
+    }
+  ],
+  "publications": [
+    {
+      "type": "Research Paper",
+      "title": "ブラウザゲームはSDGsへの関心を向上させる：SDGsへの関心向上をはかるアクティブe-learningの研究",
+      "authors": "有竹 祐樹, 西野 洋介（東京都立多摩科学技術高等学校）",
+      "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202202240626443703"
+    },
+    {
+      "type": "Conference Paper",
+      "title": "行為主体感と環境実在感の両立に向けたマルチチャネル風覚提示システム「GLIDE」の提案",
+      "authors": "有竹 祐樹, 栗原 渉, 三上 浩司（東京工科大学）",
+      "url": "https://www.interaction-ipsj.org/proceedings/2026/data/bib/2A01.html"
+    },
+    {
+      "type": "International Publication",
+      "title": "GLIDE: Multi-Channel Wind Display Separating Self-Motion and Environmental Airflow",
+      "authors": "Yuki Aritake, Wataru Kurihara, and Koji Mikami. 2026. In Proceedings of the SIGGRAPH Asia 2026 Emerging Technologies (SA Emerging Technologies ’26). Association for Computing Machinery, New York, NY, USA, Article 10, 1–3.",
+      "url": "https://doi.org/10.1145/3829251.3839411",
+      "doi": "10.1145/3829251.3839411"
+    }
+  ],
+  "researchActivities": [
+    {
+      "date": "令和3年11月4日",
+      "event": "Japan Super Science Fair 2021",
+      "title": "The Research on Rising Interest in SDGs ~ Learning from SDGs from Browser Games ~",
+      "detail": "立命館中学校・高等学校、口頭発表"
+    },
+    {
+      "date": "令和3年11月23日",
+      "event": "第28回東京都高等学校工業科生徒研究成果発表大会",
+      "title": "SDGsへの関心向上をはかるブラウザゲームの開発",
+      "detail": "東京都教育委員会及び東京都立工業高等学校長会、口頭発表"
+    },
+    {
+      "date": "令和3年12月19日",
+      "event": "令和２年度東京都内SSH指定校合同発表会",
+      "title": "SDGsへの関心向上をはかるブラウザゲームの開発 ～ブラウザゲームで学ぶSDGs～",
+      "detail": "工学院大学、ポスター発表"
+    },
+    {
+      "date": "令和4年3月5日",
+      "event": "第4回中高生情報学研究コンテスト",
+      "title": "SDGsへの関心向上をはかるブラウザゲームの開発 ～ブラウザゲームで学ぶSDGs～",
+      "detail": "一般社団法人情報処理学会 情報処理教育委員会・初等中等教育委員会、ポスター・動画発表。中高生研究賞奨励賞。",
+      "url": "https://www.ipsj.or.jp/event/taikai/84/84PosterSession/awardee.html"
+    },
+    {
+      "date": "令和4年3月13日",
+      "event": "首都圏オープン生徒研究発表会2022",
+      "title": "SDGsへの関心向上をはかるブラウザゲームの開発 ～ブラウザゲームで学ぶSDGs～",
+      "detail": "早稲田大学高等学院生物科、口頭発表"
+    },
+    {
+      "date": "令和4年3月16日",
+      "event": "ISSジュニア＆学生ポスターセッション",
+      "title": "SDGsへの関心向上をはかるブラウザゲームの開発 ～ブラウザゲームで学ぶSDGs～",
+      "detail": "電子情報通信学会、口頭発表"
+    },
+    {
+      "date": "令和4年3月19日",
+      "event": "電気学会U-21学生発表会",
+      "title": "SDGsへの関心向上をはかるブラウザゲームの開発 ～ブラウザゲームで学ぶSDGs～",
+      "detail": "電気学会 電力・エネルギー部門・新進会員活動委員会、動画発表",
+      "url": "https://www.iee.jp/pes/u-21-2022-award/"
+    },
+    {
+      "date": "令和4年3月29日",
+      "event": "e-IDEX 2022 Technology for Humanity",
+      "title": "The Research on Rising Interest in SDGs ~ Learning from SDGs from Browser Games ~",
+      "detail": "動画発表"
+    },
+    {
+      "date": "令和4年9月13日",
+      "event": "FIT2022 第21回情報科学技術フォーラム",
+      "title": "ブラウザゲームはSDGsへの関心を向上させる：SDGsへの関心向上をはかるアクティブe-learningの研究",
+      "detail": "発表",
+      "url": "https://www.ipsj.or.jp/event/fit/fit2022/FIT2022_program/data/html/program/k.html"
+    },
+    {
+      "date": "令和5年3月4日",
+      "event": "第5回中高生情報学研究コンテスト",
+      "title": "SDGsへの関心向上のためのWeb学習環境の開発及び評価",
+      "detail": "一般社団法人情報処理学会 情報処理教育委員会・初等中等教育委員会、ポスター・動画発表、入選"
+    },
+    {
+      "date": "2026/03/03",
+      "event": "情報処理学会 インタラクション2026",
+      "title": "行為主体感と環境実在感の両立に向けたマルチチャネル風覚提示システム「GLIDE」の提案",
+      "detail": "有竹 祐樹，栗原 渉，三上 浩司（東京工科大学）、デモ発表",
+      "url": "https://www.interaction-ipsj.org/proceedings/2026/data/bib/2A01.html"
+    },
+    {
+      "date": "2026/03/09",
+      "event": "XR Tokyo – Soaring Beyond Reality",
+      "title": "Introducing “Hayatsubasa” - Become a bird with fans and uchiwa!",
+      "detail": "Yuki Aritake、発表",
+      "url": "https://www.meetup.com/xrtokyo/events/313474472/"
+    },
+    {
+      "date": "2026/12/01–04",
+      "event": "SIGGRAPH Asia 2026 – Emerging Technologies",
+      "title": "GLIDE: Multi-Channel Wind Display Separating Self-Motion and Environmental Airflow",
+      "detail": "論文採択・Emerging Technologiesでのインタラクティブデモ展示。展示会場：Exhibition Hall 7AB, Level 3。Kuala Lumpur Convention Centre, Kuala Lumpur, Malaysia。",
+      "url": "https://doi.org/10.1145/3829251.3839411"
+    },
+    {
+      "date": "2026/12/02 13:09–13:17 (GMT+8)",
+      "event": "SIGGRAPH Asia 2026 – Emerging Technologies Talk 2",
+      "title": "GLIDE: Multi-Channel Wind Display Separating Self-Motion and Environmental Airflow",
+      "detail": "口頭プレゼンテーション。Exhibition Halls 6ABC, Talk Stage, Level 1。Contributors: Yuki Aritake, Wataru Kurihara, Koji Mikami（Tokyo University of Technology）。",
+      "url": "https://doi.org/10.1145/3829251.3839411",
+      "abstract": "GLIDE physically separates self-motion and environmental airflow using two independent wind channels: a face-mounted fan for speed-dependent wind and a body-scale fan for spatial airflow. Users embody an albatross and navigate invisible wind structures through touch, exploring wind as a navigational information medium in VR."
+    }
+  ],
+  "gameEvents": [
+    {
+      "date": "2024/11/24",
+      "event": "CREATIVE JAM ✕ THE CITY",
+      "project": "Cybuya.Hub",
+      "detail": "Team 1",
+      "url": "https://www.404shibuya.tokyo/event/creativejamthecity/"
+    },
+    {
+      "date": "令和7年1月18日",
+      "event": "Game Pit Tokyo 2025",
+      "project": "Nature’s Birdian",
+      "detail": "宝塚大学 GAME PIT制作委員会、Unity、チーム制作（Cyberd）、投票2位",
+      "url": "https://gamepit.tokyo/#report"
+    },
+    {
+      "date": "令和7年1月26日",
+      "event": "Global Game Jam 2025",
+      "project": "バブリー DE SHOW",
+      "detail": "東京工科大学、チーム制作（昭和百年）",
+      "url": "https://globalgamejam.org/games/2025/hafuri-de-show-6"
+    },
+    {
+      "date": "令和7年3月19日",
+      "event": "マーベラスゲームジャム 2025",
+      "project": "もっくんろーる",
+      "detail": "東京大学 中山未来ファクトリー、チーム制作（Cyberd）、準優秀賞",
+      "url": "https://gamejam.marv.jp/202503/"
+    },
+    {
+      "date": "令和7年3月22日",
+      "event": "Game³",
+      "project": "Nature’s Birdian / Mr.Matsuda’s Cyber Highway",
+      "detail": "東京科学大学デジタル創作同好会traP、CyberAgent。チーム制作（Cyberd）・個人制作",
+      "url": "https://game3.trap.games/entry/712423b6-5b5f-4e99-b4c2-bfa7e5ffe684"
+    },
+    {
+      "date": "令和7年3月23日",
+      "event": "東京工科大学 来場型オープンキャンパス",
+      "project": "ハヤツバサ",
+      "detail": "東京工科大学八王子キャンパス、チーム制作（クロウバー）",
+      "url": "https://x.com/TUTgp2025/status/1903652987802964380"
+    },
+    {
+      "date": "令和7年4月30日",
+      "event": "Indie Game Night",
+      "project": "ハヤツバサ",
+      "detail": "DyCE Global Board Game Cafe 秋葉原店、チーム制作（クロウバー）",
+      "url": "https://www.dyce-boardgamecafe.com/blank/indigemunaito-indie-game-night-8"
+    },
+    {
+      "date": "令和7年5月21日",
+      "event": "Tokyo Indies",
+      "project": "ハヤツバサ",
+      "detail": "秋葉原 MOGRA、チーム制作（クロウバー）",
+      "url": "https://x.com/tokyo_indies/status/1925063193237639429"
+    },
+    {
+      "date": "令和7年6月8日",
+      "event": "新横浜Creators’ Playground 第1回",
+      "project": "ハヤツバサ",
+      "detail": "インディゲームもくもく会、学校法人岩崎学園、横浜デジタルアーツ専門学校、チーム制作（クロウバー）",
+      "url": "https://indiegame.connpass.com/event/351918/"
+    },
+    {
+      "date": "2025年（開催日記載なし）",
+      "event": "東京ゲームダンジョン9",
+      "project": "ハヤツバサ",
+      "url": "https://x.com/Hayatsubasa_tut/status/1949062140633235465"
+    },
+    {
+      "date": "2025/08/08",
+      "event": "学生インディーゲーム展 by ゲームクリエイター甲子園",
+      "project": "ハヤツバサ",
+      "url": "https://x.com/Hayatsubasa_tut/status/1953320199786279394"
+    },
+    {
+      "date": "2025年（開催日記載なし）",
+      "event": "東京工科大学×日本工学院「ミライ発見フェス」",
+      "project": "ハヤツバサ",
+      "url": "https://x.com/Hayatsubasa_tut/status/1953365500760900095"
+    },
+    {
+      "date": "2025年（開催日記載なし）",
+      "event": "東京ゲームショウ2025",
+      "project": "ハヤツバサ",
+      "url": "https://x.com/Hayatsubasa_tut/status/1971024323155775898"
+    },
+    {
+      "date": "2025年（開催日記載なし）",
+      "event": "【特別回】ゲムダンもくもく百宴祭（協賛：株式会社MIXI）",
+      "project": "ハヤツバサ",
+      "url": "https://x.com/aritake4ya/status/1997232416294154427"
+    },
+    {
+      "date": "2025年（開催日記載なし）",
+      "event": "シネプロ学生映画祭2025",
+      "project": "ハヤツバサ",
+      "url": "https://x.com/Hayatsubasa_tut/status/1999627175440552058"
+    },
+    {
+      "date": "令和8年1月24日",
+      "event": "Game Pit Tokyo 2026",
+      "project": "ハヤツバサ",
+      "detail": "宝塚大学 GAME PIT制作委員会、Unity、チーム制作（クロウバー）、投票1位",
+      "url": "https://gamepit.tokyo/#report"
+    },
+    {
+      "date": "令和8年1月30日",
+      "event": "Global Game Jam 2026",
+      "project": "Blend in, get out",
+      "detail": "東京工科大学、チーム制作（Dr. Beak Studio）",
+      "url": "https://globalgamejam.org/games/2026/dr-beak-studio-0"
+    },
+    {
+      "date": "2026年（開催日記載なし）",
+      "event": "東京ゲームダンジョン11",
+      "project": "ハヤツバサ",
+      "url": "https://x.com/Hayatsubasa_tut/status/2020726316077838507"
+    },
+    {
+      "date": "2026年（開催日記載なし）",
+      "event": "「神ゲー創造主エボリューション2025」×「ゲームクリエイター甲子園2025」合同発表展示会",
+      "project": "ハヤツバサ",
+      "url": "https://x.com/Hayatsubasa_tut/status/2021404800479547533"
+    },
+    {
+      "date": "2026/02/27",
+      "event": "Indie Game Hub（東京開催）",
+      "project": "ハヤツバサ",
+      "url": "https://indiegamehub-20260227.peatix.com/"
+    },
+    {
+      "date": "2026/04/07",
+      "event": "Tokyo Game Bridge at Tokyo Art Tank vol.15",
+      "project": "ハヤツバサ",
+      "url": "https://www.meetup.com/tokyo-live-music-art-meetup/events/313186742/"
+    },
+    {
+      "date": "2026/04/17",
+      "event": "Indie Game Hub（東京開催）",
+      "project": "TORIMA HEADBANG",
+      "url": "https://indiegamehub-20260227.peatix.com/"
+    },
+    {
+      "date": "2026/05/22",
+      "event": "BitSummit PUNCH",
+      "project": "TORIMA HEADBANG / ハヤツバサ",
+      "detail": "TORIMA HEADBANGでSTUDENT GAMEJAM AWARD受賞。",
+      "url": "https://bitsummit.org/%e3%80%8cbitsummit-punch%e3%80%8d%e3%82%a2%e3%83%af%e3%83%bc%e3%83%89%e5%8f%97%e8%b3%9e%e4%bd%9c%e5%93%81%e7%99%ba%e8%a1%a8%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-%e4%bd%b5%e3%81%9b%e3%81%a6/"
+    },
+    {
+      "date": "2026/08",
+      "event": "TikTok for Gaming GG祭2026",
+      "project": "TORIMA HEADBANG",
+      "detail": "BitSummitブースのアワード受賞作品として出展。",
+      "url": "https://x.com/TorimaHeadbang/status/2085334224375366016"
+    },
+    {
+      "date": "2026/09",
+      "event": "東京ゲームショウ2026",
+      "project": "TORIMA HEADBANG",
+      "detail": "新楽曲・SE実装版を出展。BitSummitブースのアワード受賞作品として出展。",
+      "url": "https://x.com/TorimaHeadbang/status/2100351522278130148"
+    }
+  ],
+  "media": [
+    {
+      "date": "2026/02/22 22:48～",
+      "type": "TV",
+      "outlet": "テレビ東京",
+      "title": "いいｅｅｅｅｅパーク",
+      "project": "ハヤツバサ",
+      "detail": "テレビ番組出演・作品紹介"
+    },
+    {
+      "date": "2026/07",
+      "type": "Article",
+      "outlet": "Mogura VR News",
+      "title": "TORIMA HEADBANG 体験レポート",
+      "project": "TORIMA HEADBANG",
+      "url": "https://www.moguravr.com/torima-headbang-report/",
+      "social": "https://x.com/TorimaHeadbang/status/2076314250650493007"
+    },
+    {
+      "date": "2026/09",
+      "type": "Article",
+      "outlet": "4Gamer",
+      "title": "TORIMA HEADBANG プレイレポート",
+      "project": "TORIMA HEADBANG",
+      "url": "https://www.4gamer.net/games/044/G104472/20260921042/",
+      "social": "https://x.com/TorimaHeadbang/status/2102403633195409566"
+    },
+    {
+      "date": "2026/09",
+      "type": "Live Broadcast",
+      "outlet": "ニコニコニュース",
+      "title": "東京ゲームショウ2026 生中継番組",
+      "project": "TORIMA HEADBANG",
+      "url": "https://live.nicovideo.jp/watch/lv351411369#33:13",
+      "social": "https://x.com/TorimaHeadbang/status/2102408120664539530"
+    },
+    {
+      "date": "2026/10",
+      "type": "TV",
+      "outlet": "BS朝日",
+      "title": "バーチャルスコープ — 東京ゲームショウ特集",
+      "project": "TORIMA HEADBANG",
+      "url": "https://youtu.be/xL_kLZOXi3I?si=buQirSUG4NSe69QI",
+      "social": "https://x.com/TorimaHeadbang/status/2112102651769102675"
+    },
+    {
+      "date": "掲載日記載なし",
+      "type": "Article",
+      "outlet": "みらいぶ",
+      "title": "SDGsに貢献したい! まず子ども達の関心を高めるゲームを作ってみた",
+      "url": "https://activity.miraibook.jp/live/220301/07/"
+    },
+    {
+      "date": "掲載日記載なし",
+      "type": "Article",
+      "outlet": "ねとらぼ",
+      "title": "初リリースから28年、ついに出たAviUtl“2”で早速作ったのは……「センス良すぎるw」 粋な初作品に「悔しい、もう作られている」",
+      "url": "https://nlab.itmedia.co.jp/cont/articles/3468102/"
+    },
+    {
+      "date": "記事",
+      "type": "Article",
+      "outlet": "note",
+      "title": "チームでのUE5＆VR＆デバイス開発でTGS2025に羽ばたくまでの道のりを書きたかった",
+      "url": "https://note.com/aritakelab/n/n4b5ee4a631eb"
+    }
+  ],
+  "awards": {
+    "research": [
+      {
+        "name": "第28回東京都高等学校工業科生徒研究成果発表大会",
+        "award": "優秀賞",
+        "date": "令和3年11月23日",
+        "organizer": "東京都教育委員会及び東京都立工業高等学校長会"
+      },
+      {
+        "name": "電気学会U-21学生発表会",
+        "award": "優秀賞",
+        "organizer": "電気学会 電力・エネルギー部門・新進会員活動委員会",
+        "url": "https://www.iee.jp/pes/u-21-2022-award/"
+      },
+      {
+        "name": "第4回中高生情報学研究コンテスト",
+        "award": "中高生研究賞奨励賞",
+        "date": "令和4年3月5日",
+        "organizer": "情報処理学会 情報処理教育委員会・初等中等教育委員会",
+        "url": "https://www.ipsj.or.jp/event/taikai/84/84PosterSession/awardee.html"
+      },
+      {
+        "name": "首都圏オープン生徒研究発表会2022",
+        "award": "優等賞",
+        "date": "令和4年3月13日",
+        "organizer": "早稲田大学高等学院生物科"
+      },
+      {
+        "name": "日本エネルギー学会創立100周年記念論文 中学生・高校生部門",
+        "award": "優秀賞",
+        "date": "令和4年8月3日",
+        "organizer": "一般社団法人日本エネルギー学会"
+      },
+      {
+        "name": "第5回中高生情報学研究コンテスト",
+        "award": "入選",
+        "date": "令和5年3月4日",
+        "organizer": "情報処理学会 情報処理教育委員会・初等中等教育委員会",
+        "url": "https://sites.google.com/view/85postersession/%E5%8F%97%E8%B3%9E%E8%80%85"
+      }
+    ],
+    "game": [
+      {
+        "name": "ゲームクリエイター甲子園2025",
+        "award": "総合賞 佳作・NTTドコモ賞・中林寿文賞",
+        "date": "2026/02/11",
+        "project": "ハヤツバサ"
+      },
+      {
+        "name": "BitSummit PUNCH / Game Jam 2026",
+        "award": "STUDENT GAMEJAM AWARD",
+        "date": "2026/05/22",
+        "project": "TORIMA HEADBANG",
+        "url": "https://bitsummit.org/%e3%80%8cbitsummit-punch%e3%80%8d%e3%82%a2%e3%83%af%e3%83%bc%e3%83%89%e5%8f%97%e8%b3%9e%e4%bd%9c%e5%93%81%e7%99%ba%e8%a1%a8%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-%e4%bd%b5%e3%81%9b%e3%81%a6/"
+      },
+      {
+        "name": "Game Pit Tokyo 2026",
+        "award": "総合1位",
+        "date": "令和8年1月24日",
+        "project": "ハヤツバサ",
+        "organizer": "宝塚大学 GAME PIT制作委員会・Unity"
+      },
+      {
+        "name": "Game Pit Tokyo 2025",
+        "award": "投票2位",
+        "date": "令和7年1月18日",
+        "project": "Nature’s Birdian",
+        "organizer": "宝塚大学 GAME PIT制作委員会・Unity"
+      },
+      {
+        "name": "HSPプログラムコンテスト2021",
+        "award": "学生賞",
+        "date": "令和3年12月1日",
+        "project": "Mr.Matsuda’s Cyber Highway",
+        "url": "https://hsp.tv/contest2021/cntst_final.html"
+      },
+      {
+        "name": "HSPプログラムコンテスト2022",
+        "award": "学生賞",
+        "date": "令和4年12月1日",
+        "project": "17まいのはなびら",
+        "url": "https://hsp.tv/contest2022/cntst_final.html"
+      }
+    ],
+    "other": [
+      {
+        "name": "ORANGE CUP 2021－アイデアのタネコンテスト",
+        "award": "準優秀賞",
+        "date": "令和3年7月19日",
+        "organizer": "拓殖大学・工学部"
+      },
+      {
+        "name": "東京工科大学 メディア学部",
+        "award": "学長賞",
+        "date": "令和6年7月10日",
+        "organizer": "メディア学部長"
+      },
+      {
+        "name": "東京工科大学 メディア学部",
+        "award": "学部長賞",
+        "date": "令和6年7月12日",
+        "organizer": "メディア学部長"
+      },
+      {
+        "name": "東京工科大学 メディア学部",
+        "award": "学部長賞",
+        "date": "令和7年5月28日",
+        "organizer": "メディア学部長"
+      },
+      {
+        "name": "東京工科大学 メディア学部",
+        "award": "学長賞",
+        "date": "令和7年6月24日",
+        "organizer": "メディア学部長"
+      }
+    ]
+  },
+  "competitions": [
+    {
+      "name": "第21回日本情報オリンピック",
+      "result": "一次予選通過",
+      "organizer": "特定非営利活動法人 情報オリンピック日本委員会"
+    },
+    {
+      "name": "ROFU BEATBOX CONTEST 2021 ～みんなでアジチャン～ #RBC2021",
+      "result": "入賞・課題曲A",
+      "organizer": "Rofu"
+    }
+  ],
+  "qualifications": [
+    {
+      "name": "GTEC (Advanced)",
+      "result": "1032 / 1280 pts. (R:234/320, L:271/320, W:247/320, S:280/320)",
+      "date": "令和4年6月11日"
+    },
+    {
+      "name": "TOEIC Listening & Reading",
+      "result": "650 / 990 pts. (L:375/495, R:275/495)",
+      "date": "令和4年9月11日"
+    },
+    {
+      "name": "基本情報技術者",
+      "result": "合格（午前: 70/100, 午後: 60.5/100）",
+      "date": "令和4年11月29日"
+    },
+    {
+      "name": "普通自動車第一種運転免許",
+      "result": "取得",
+      "date": "令和5年8月14日"
+    }
+  ],
+  "otherActivities": [
+    {
+      "name": "高大連携・基礎プログラミング",
+      "detail": "修了",
+      "organizer": "電気通信大学",
+      "date": "令和3年度"
+    },
+    {
+      "name": "INTERNATIONAL EXPERIENCE COURSE : ICT SILPAKORN UNIVERSITY 2025",
+      "detail": "ワークショップ参加",
+      "organizer": "シラパコーン大学",
+      "date": "2025/06/15 – 2025/06/19",
+      "url": "https://ict.su.ac.th/?p=4631"
+    },
+    {
+      "name": "INTERNATIONAL EXPERIENCE COURSE : ICT SILPAKORN UNIVERSITY 2026",
+      "detail": "ワークショップ参加",
+      "organizer": "シラパコーン大学",
+      "date": "2026/06/18 – 2026/06/22"
+    }
+  ],
+  "creativeWorks": [
+    {
+      "category": "Video",
+      "name": "雛の悟り | The Chick Realized",
+      "url": "https://youtu.be/9BaaFpGvkD0?feature=shared"
+    },
+    {
+      "category": "Music / Beatbox",
+      "name": "Fast as Faster (Beatbox)",
+      "url": "https://youtu.be/uEZypOBXPps?si=Hy11fngPY6OVCaC9"
+    }
+  ],
+  "services": [
+    {
+      "title": "ゲーム・XR開発",
+      "items": [
+        "Unity / Unreal Engine 5 を用いた開発",
+        "ゲームのプロトタイプ制作、メインロジックの実装",
+        "VR/AR（XR）コンテンツの開発（Meta Quest、STYLYなど）",
+        "うちわとファンを用いた体感型VRフライトゲーム『ハヤツバサ』で、ゲームクリエイター甲子園2025 総合賞 佳作等、Game Pit Tokyo 2026 総合1位の実績",
+        "大学では『鳥になること』の研究として、Arduino等を用いたデバイス連動型の体感システムを構築",
+        "企画段階から実装まで、『こんなゲーム／体験を作りたい』『既存のゲームをVR化したい』『イベント用の展示デバイスを考えたい』などの相談に対応"
+      ]
+    },
+    {
+      "title": "動画制作・編集",
+      "items": [
+        "AviUtl等を用いた動画編集・プロモーション映像制作",
+        "PV・MV制作、YouTube等での動画投稿実績"
+      ]
+    },
+    {
+      "title": "2Dデザイン",
+      "items": [
+        "名刺、チラシ、バナー、宣伝用ビジュアルの作成",
+        "個人向けクリエイター名刺を4種類、販促用チラシ、ロゴを制作",
+        "ドット絵制作。ゲーム内アセットやPV等での使用実績"
+      ]
+    },
+    {
+      "title": "ゲーム制作指導",
+      "items": [
+        "HSP3、Unity、Unreal Engine等のゲーム制作学習サポート。プログラミングや数学的知識の指導",
+        "母校でHSP3を用いたゲーム制作講座を担当。大学でもSA等で学生のゲーム制作をサポート",
+        "個別指導塾で理系科目の講師経験"
+      ]
+    },
+    {
+      "title": "ビートボックス",
+      "items": [
+        "アカペラのボイスパーカッション、パフォーマンス、収録など",
+        "自作曲やコンテスト受賞の経験"
+      ]
+    },
+    {
+      "title": "ボイスアクター",
+      "items": [
+        "ゲーム内音声、ゲームPVのナレーション等",
+        "日本語・英語に対応"
+      ]
+    },
+    {
+      "title": "英語対応",
+      "items": [
+        "上記サービスを含む英語でのコミュニケーション",
+        "タイでの現地ワークショップ、ドイツ・メキシコのメンバーとの長期オンラインゲームジャムの経験"
+      ]
+    }
+  ],
+  "personalActivities": [
+    {
+      "status": "予定",
+      "date": "2026/12/31",
+      "event": "コミックマーケット109（3日目）",
+      "activity": "アークナイツ サイレンスのコスプレで参加予定。初めてのコミケ・一般コスプレ参加。今後もコスプレ活動を継続予定。",
+      "note": "参加前の予定として掲載。イベント終了後に写真・活動記録へ更新予定。"
+    }
+  ],
+  "contact": [
+    {
+      "title": "Email",
+      "url": "mailto:aritakelab@gmail.com",
+      "value": "aritakelab@gmail.com"
+    },
+    {
+      "title": "ViViViT",
+      "url": "https://www.vivivit.com/aritakelab",
+      "value": "vivivit.com/aritakelab"
+    },
+    {
+      "title": "YouTube",
+      "url": "https://www.youtube.com/@AritakeLAB",
+      "value": "@AritakeLAB"
+    },
+    {
+      "title": "X / Twitter",
+      "url": "https://x.com/aritake4ya",
+      "value": "@aritake4ya"
+    },
+    {
+      "title": "Instagram",
+      "url": "https://www.instagram.com/yuki_aritake/",
+      "value": "@yuki_aritake"
+    },
+    {
+      "title": "Facebook",
+      "url": "https://www.facebook.com/Aritake4ya",
+      "value": "Aritake4ya"
+    },
+    {
+      "title": "LinkedIn",
+      "url": "https://www.linkedin.com/in/yuki-aritake-7560b0365/",
+      "value": "Yuki Aritake"
+    },
+    {
+      "title": "GitHub",
+      "url": "https://github.com/AritakeLAB",
+      "value": "github.com/AritakeLAB"
+    },
+    {
+      "title": "Discord",
+      "url": "https://discord.com/users/727798814345265243",
+      "value": "aritakelab"
+    },
+    {
+      "title": "ORCID",
+      "url": "https://orcid.org/0009-0004-9907-0558",
+      "value": "0009-0004-9907-0558"
+    },
+    {
+      "title": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=FNjxO9kAAAAJ",
+      "value": "Yuki Aritake"
+    },
+    {
+      "title": "itch.io",
+      "url": "https://aritakelab.itch.io/",
+      "value": "AritakeLAB"
+    },
+    {
+      "title": "Steam",
+      "url": "https://steamcommunity.com/profiles/76561199107303164/",
+      "value": "AritakeLAB"
+    },
+    {
+      "title": "note",
+      "url": "https://note.com/aritakelab",
+      "value": "Yuki Aritake / 有竹 祐樹"
+    },
+    {
+      "title": "TikTok",
+      "url": "https://www.tiktok.com/@yuki_aritake",
+      "value": "@yuki_aritake"
+    },
+    {
+      "title": "Threads",
+      "url": "https://www.threads.com/@yuki_aritake",
+      "value": "@yuki_aritake"
+    },
+    {
+      "title": "Bluesky",
+      "url": "https://bsky.app/profile/aritakelab.bsky.social",
+      "value": "aritakelab.bsky.social"
+    }
+  ],
+  "siteNote": "This is a Common Myna. They did not help build this website."
+}
