@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="ja">
 <head>
@@ -9,7 +10,6 @@
 <link rel="stylesheet" href="../assets/css/site.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 <style>
-/* Compact portfolio layout */
 .portfolio-page{width:min(100%,1180px);padding:clamp(14px,2vw,24px);border:0;border-radius:6px;box-shadow:none}
 body:has(.portfolio-page){padding:10px}
 .portfolio-page .site-nav{margin-bottom:10px}
@@ -39,7 +39,16 @@ body:has(.portfolio-page){padding:10px}
 .portfolio-page .timeline-item{padding-bottom:7px}
 .portfolio-page .service li{margin:3px 0;font-size:.76rem}
 .portfolio-page .contact-grid{gap:6px}
-.portfolio-page .contact-link{padding:8px;border-radius:4px}
+.portfolio-page .contact-link{
+ display:flex;align-items:center;gap:10px;padding:9px 10px;
+ border-radius:4px;min-width:0
+}
+.portfolio-page .contact-link>i{
+ width:22px;flex-shrink:0;text-align:center;font-size:1.05rem;color:var(--blue)
+}
+.portfolio-page .contact-text{min-width:0;flex:1}
+.portfolio-page .contact-link strong{display:block;font-size:.8rem}
+.portfolio-page .contact-link small{display:block;color:var(--muted);font-size:.7rem;overflow-wrap:anywhere}
 .portfolio-page .footer{margin-top:22px;padding-top:10px}
 .portfolio-page .resource-list{margin-top:6px;gap:12px}
 .portfolio-page .resource-list a{font-size:.72rem}
@@ -61,7 +70,6 @@ body:has(.portfolio-page){padding:10px}
 <a href="../">Home</a>
 <a href="../projects/">Projects</a>
 <a href="./" aria-current="page">Full Portfolio</a>
-<a href="mailto:aritakelab@gmail.com">Contact</a>
 </div>
 </nav>
 
@@ -77,12 +85,10 @@ body:has(.portfolio-page){padding:10px}
 </header>
 
 <section class="section" id="profile">
-<div class="section-head">
-<div>
+<div class="section-head"><div>
 <p class="eyebrow">About</p>
 <h2>プロフィール / Profile</h2>
-</div>
-</div>
+</div></div>
 <div class="bio" id="bio"></div>
 <div class="subsection">
 <h3>基本情報</h3>
@@ -95,141 +101,101 @@ body:has(.portfolio-page){padding:10px}
 </section>
 
 <section class="section" id="education">
-<div class="section-head">
-<div>
+<div class="section-head"><div>
 <p class="eyebrow">Education</p>
 <h2>経歴</h2>
-</div>
-</div>
+</div></div>
 <div class="card timeline" id="education-list"></div>
 </section>
 
 <section class="section" id="publications">
-<div class="section-head">
-<div>
+<div class="section-head"><div>
 <p class="eyebrow">Research Output</p>
 <h2>論文 / Publications</h2>
-</div>
-</div>
+</div></div>
 <div class="list" id="publication-list"></div>
 </section>
 
 <section class="section" id="creative">
-<div class="section-head">
-<div>
+<div class="section-head"><div>
 <p class="eyebrow">Other Creative Works</p>
 <h2>映像・音楽・記事</h2>
-</div>
-</div>
+</div></div>
 <div class="grid" id="creative-list"></div>
 </section>
 
 <section class="section" id="research">
-<div class="section-head">
-<div>
+<div class="section-head"><div>
 <p class="eyebrow">Presentations &amp; Exhibitions</p>
 <h2>研究発表・展示・参加</h2>
 <p>高校時代のSDGs研究発表は、すべてブラウザゲーム『17まいのはなびら』の開発・評価に関連するものです。</p>
-</div>
-</div>
+</div></div>
 <div class="list" id="research-list"></div>
 </section>
 
 <section class="section" id="game-events">
-<div class="section-head">
-<div>
+<div class="section-head"><div>
 <p class="eyebrow">Game Development</p>
 <h2>ゲーム制作・展示・参加</h2>
 <p>作品ごとの制作履歴に加え、イベント参加・展示の記録を掲載。</p>
-</div>
-</div>
+</div></div>
 <div class="list" id="game-event-list"></div>
 </section>
 
 <section class="section" id="media">
-<div class="section-head">
-<div>
+<div class="section-head"><div>
 <p class="eyebrow">Press &amp; Media</p>
 <h2>テレビ出演・メディア掲載</h2>
-</div>
-</div>
+</div></div>
 <div class="list" id="media-list"></div>
 </section>
 
 <section class="section" id="awards">
-<div class="section-head">
-<div>
+<div class="section-head"><div>
 <p class="eyebrow">Awards</p>
 <h2>受賞</h2>
-</div>
-</div>
+</div></div>
 <div class="two-col">
-<div>
-<h3>研究</h3>
-<div class="list" id="awards-research"></div>
-</div>
-<div>
-<h3>ゲーム制作</h3>
-<div class="list" id="awards-game"></div>
-</div>
-<div>
-<h3>その他</h3>
-<div class="list" id="awards-other"></div>
-</div>
+<div><h3>研究</h3><div class="list" id="awards-research"></div></div>
+<div><h3>ゲーム制作</h3><div class="list" id="awards-game"></div></div>
+<div><h3>その他</h3><div class="list" id="awards-other"></div></div>
 </div>
 </section>
 
 <section class="section" id="other-records">
-<div class="section-head">
-<div>
+<div class="section-head"><div>
 <p class="eyebrow">Additional Records</p>
 <h2>大会・資格・国際交流</h2>
-</div>
-</div>
+</div></div>
 <div class="two-col">
-<div>
-<h3>大会</h3>
-<div class="list" id="competition-list"></div>
-</div>
-<div>
-<h3>資格・検定</h3>
-<div class="list" id="qualification-list"></div>
-</div>
-<div>
-<h3>その他の活動</h3>
-<div class="list" id="other-activity-list"></div>
-</div>
+<div><h3>大会</h3><div class="list" id="competition-list"></div></div>
+<div><h3>資格・検定</h3><div class="list" id="qualification-list"></div></div>
+<div><h3>その他の活動</h3><div class="list" id="other-activity-list"></div></div>
 </div>
 </section>
 
 <section class="section" id="services">
-<div class="section-head">
-<div>
+<div class="section-head"><div>
 <p class="eyebrow">Work With Me</p>
 <h2>依頼 / Services</h2>
 <p>記載のない内容もお気軽にご相談ください。</p>
-</div>
-</div>
+</div></div>
 <div class="grid" id="service-list"></div>
 </section>
 
 <section class="section" id="personal">
-<div class="section-head">
-<div>
+<div class="section-head"><div>
 <p class="eyebrow">Personal Activities</p>
 <h2>個人活動・今後の予定</h2>
-</div>
-</div>
+</div></div>
 <div id="personal-list" class="list"></div>
 </section>
 
 <section class="section" id="contact">
-<div class="section-head">
-<div>
+<div class="section-head"><div>
 <p class="eyebrow">Contact</p>
 <h2>連絡先 / Contact</h2>
-</div>
-</div>
+</div></div>
 <div class="contact-grid" id="contact-list"></div>
 </section>
 
@@ -237,15 +203,61 @@ body:has(.portfolio-page){padding:10px}
 </main>
 
 <script>
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const safeUrl=u=>{try{const x=new URL(u,location.href);return ['http:','https:','mailto:'].includes(x.protocol)?x.href:'#'}catch{return '#'}};
-const link=(u,label)=>u?`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener noreferrer">${esc(label||'詳細')} ↗</a>`:'';
-const item=(title,meta,detail,url)=>`<article class="list-item"><h3>${url?link(url,title):esc(title)}</h3>${meta?`<span class="date">${esc(meta)}</span>`:''}${detail?`<p>${esc(detail)}</p>`:''}</article>`;
-const researchItem=x=>`<article class="list-item"><h3>${esc(x.event)}</h3>${x.date?`<span class="date">${esc(x.date)}</span>`:''}${x.title?`<p class="research-title">${esc(x.title)}</p>`:''}${x.detail?`<p>${esc(x.detail)}</p>`:''}${x.abstract?`<p class="abstract" lang="en">${esc(x.abstract)}</p>`:''}${x.links?.length?`<div class="resource-list">${x.links.map(l=>link(l.url,l.title)).join('')}</div>`:x.url?`<div class="resource-list">${link(x.url,'詳細')}</div>`:''}</article>`;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({
+ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+}[c]));
+
+const safeUrl=u=>{
+ try{
+  const x=new URL(u,location.href);
+  return ['http:','https:','mailto:'].includes(x.protocol)?x.href:'#';
+ }catch{return '#'}
+};
+
+const link=(u,label)=>u
+ ?`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener noreferrer">${esc(label||'詳細')} ↗</a>`
+ :'';
+
+const item=(title,meta,detail,url)=>`
+ <article class="list-item">
+  <h3>${url?link(url,title):esc(title)}</h3>
+  ${meta?`<span class="date">${esc(meta)}</span>`:''}
+  ${detail?`<p>${esc(detail)}</p>`:''}
+ </article>`;
+
+const researchItem=x=>`
+ <article class="list-item">
+  <h3>${esc(x.event)}</h3>
+  ${x.date?`<span class="date">${esc(x.date)}</span>`:''}
+  ${x.title?`<p class="research-title">${esc(x.title)}</p>`:''}
+  ${x.detail?`<p>${esc(x.detail)}</p>`:''}
+  ${x.abstract?`<p class="abstract" lang="en">${esc(x.abstract)}</p>`:''}
+  ${x.links?.length?`<div class="resource-list">${x.links.map(l=>link(l.url,l.title)).join('')}</div>`:x.url?`<div class="resource-list">${link(x.url,'詳細')}</div>`:''}
+ </article>`;
 
 function fillList(id,arr,mapper){
  document.getElementById(id).innerHTML=arr.map(mapper).join('')||'<p class="copy-note">記録なし</p>';
 }
+
+const contactIcons={
+ "Email":"fa-solid fa-envelope",
+ "ViViViT":"fa-solid fa-briefcase",
+ "YouTube":"fa-brands fa-youtube",
+ "X / Twitter":"fa-brands fa-x-twitter",
+ "Instagram":"fa-brands fa-instagram",
+ "Facebook":"fa-brands fa-facebook",
+ "LinkedIn":"fa-brands fa-linkedin",
+ "GitHub":"fa-brands fa-github",
+ "Discord":"fa-brands fa-discord",
+ "ORCID":"fa-brands fa-orcid",
+ "Google Scholar":"fa-solid fa-graduation-cap",
+ "itch.io":"fa-brands fa-itch-io",
+ "Steam":"fa-brands fa-steam",
+ "note":"fa-solid fa-pen-to-square",
+ "TikTok":"fa-brands fa-tiktok",
+ "Threads":"fa-brands fa-threads",
+ "Bluesky":"fa-brands fa-bluesky"
+};
 
 async function init(){
  const pr=await fetch('portfolio.json');
@@ -258,8 +270,12 @@ async function init(){
  document.getElementById('tagline-en').textContent=p.taglineEn;
  document.getElementById('affiliation').innerHTML=`${esc(p.affiliation)}<br>${esc(p.affiliationEn)}`;
 
- document.getElementById('profile-tags').innerHTML=[...p.skills,...p.interests].map(x=>`<span class="tag">${esc(x)}</span>`).join('');
- document.getElementById('bio').innerHTML=p.bioJa.map(x=>`<p>${esc(x)}</p>`).join('')+`<p class="small muted">${esc(p.bioEn)}</p>`;
+ document.getElementById('profile-tags').innerHTML=[...p.skills,...p.interests]
+  .map(x=>`<span class="tag">${esc(x)}</span>`).join('');
+
+ document.getElementById('bio').innerHTML=
+  p.bioJa.map(x=>`<p>${esc(x)}</p>`).join('')+
+  `<p class="small muted">${esc(p.bioEn)}</p>`;
 
  document.getElementById('profile-facts').innerHTML=[
   ['Name',`${p.nameJa} (${p.reading})`],
@@ -267,43 +283,103 @@ async function init(){
   ['Affiliation',p.affiliation],
   ['Interests',p.interests.join(' / ')],
   ['Skills',p.skills.join(' / ')]
- ].map(([a,b])=>`<div class="profile-fact"><span class="eyebrow">${esc(a)}</span><span class="small">${esc(b)}</span></div>`).join('');
+ ].map(([a,b])=>`
+  <div class="profile-fact">
+   <span class="eyebrow">${esc(a)}</span>
+   <span class="small">${esc(b)}</span>
+  </div>`).join('');
 
- document.getElementById('profile-highlights').innerHTML=(p.highlights||[]).map(x=>item(x.title,'',x.detail,x.url)).join('');
+ document.getElementById('profile-highlights').innerHTML=
+  (p.highlights||[]).map(x=>item(x.title,'',x.detail,x.url)).join('');
 
- document.getElementById('education-list').innerHTML=d.education.map(x=>`<div class="timeline-item"><div class="timeline-date">${esc(x.period)}</div><div class="timeline-body"><strong>${esc(x.school)}</strong><p>${esc(x.detail)}</p></div></div>`).join('');
+ document.getElementById('education-list').innerHTML=d.education.map(x=>`
+  <div class="timeline-item">
+   <div class="timeline-date">${esc(x.period)}</div>
+   <div class="timeline-body"><strong>${esc(x.school)}</strong><p>${esc(x.detail)}</p></div>
+  </div>`).join('');
 
  fillList('publication-list',d.publications,x=>item(x.title,x.type,x.authors,x.url));
- fillList('creative-list',d.creativeWorks,x=>`<article class="card"><p class="eyebrow">${esc(x.category)}</p><h3 class="card-title">${link(x.url,x.name)}</h3></article>`);
+
+ fillList('creative-list',d.creativeWorks,x=>`
+  <article class="card">
+   <p class="eyebrow">${esc(x.category)}</p>
+   <h3 class="card-title">${link(x.url,x.name)}</h3>
+  </article>`);
+
  fillList('research-list',d.researchActivities,researchItem);
 
- fillList('game-event-list',d.gameEvents,x=>item(x.event,x.date,[x.project,x.detail].filter(Boolean).join(' — '),x.url));
+ fillList('game-event-list',d.gameEvents,x=>
+  item(x.event,x.date,[x.project,x.detail].filter(Boolean).join(' — '),x.url));
 
  fillList('media-list',d.media,x=>{
-  const base=item(`${x.outlet} — ${x.title}`,x.date,[x.type,x.project].filter(Boolean).join(' · '),x.url);
+  const base=item(
+   `${x.outlet} — ${x.title}`,
+   x.date,
+   [x.type,x.project].filter(Boolean).join(' · '),
+   x.url
+  );
   if(!x.social)return base;
-  return base.replace('</article>',`<p class="media-social"><a href="${esc(safeUrl(x.social))}" target="_blank" rel="noopener noreferrer">Xでの告知 ↗</a></p></article>`);
+  return base.replace('</article>',
+   `<p class="media-social"><a href="${esc(safeUrl(x.social))}" target="_blank" rel="noopener noreferrer">Xでの告知 ↗</a></p></article>`
+  );
  });
 
- for(const [k,id] of [['research','awards-research'],['game','awards-game'],['other','awards-other']]){
-  fillList(id,d.awards[k],x=>item(`${x.name}：${x.award}`,x.date,[x.project,x.organizer].filter(Boolean).join(' · '),x.url));
+ for(const [k,id] of [
+  ['research','awards-research'],
+  ['game','awards-game'],
+  ['other','awards-other']
+ ]){
+  fillList(id,d.awards[k],x=>
+   item(`${x.name}：${x.award}`,x.date,[x.project,x.organizer].filter(Boolean).join(' · '),x.url)
+  );
  }
 
  fillList('competition-list',d.competitions,x=>item(x.name,x.result,x.organizer,x.url));
  fillList('qualification-list',d.qualifications,x=>item(x.name,x.date,x.result));
- fillList('other-activity-list',d.otherActivities,x=>item(x.name,x.date,[x.detail,x.organizer].filter(Boolean).join(' · '),x.url));
+ fillList('other-activity-list',d.otherActivities,x=>
+  item(x.name,x.date,[x.detail,x.organizer].filter(Boolean).join(' · '),x.url)
+ );
 
- document.getElementById('service-list').innerHTML=d.services.map(x=>`<article class="card service"><h3 class="card-title">${esc(x.title)}</h3><ul>${x.items.map(y=>`<li>${esc(y)}</li>`).join('')}</ul></article>`).join('');
+ document.getElementById('service-list').innerHTML=d.services.map(x=>`
+  <article class="card service">
+   <h3 class="card-title">${esc(x.title)}</h3>
+   <ul>${x.items.map(y=>`<li>${esc(y)}</li>`).join('')}</ul>
+  </article>`).join('');
 
- fillList('personal-list',d.personalActivities,x=>`<article class="list-item"><span class="badge badge-warning">${esc(x.status)}</span><h3 style="margin-top:8px">${esc(x.event)}</h3><span class="date">${esc(x.date)}</span><p>${esc(x.activity)}</p><p class="tiny">${esc(x.note)}</p></article>`);
+ fillList('personal-list',d.personalActivities,x=>`
+  <article class="list-item">
+   <span class="badge badge-warning">${esc(x.status)}</span>
+   <h3 style="margin-top:8px">${esc(x.event)}</h3>
+   <span class="date">${esc(x.date)}</span>
+   <p>${esc(x.activity)}</p>
+   <p class="tiny">${esc(x.note)}</p>
+  </article>`);
 
- document.getElementById('contact-list').innerHTML=d.contact.map(x=>`<a class="contact-link" href="${esc(safeUrl(x.url))}" ${x.url.startsWith('http')?'target="_blank" rel="noopener noreferrer"':''}><strong>${esc(x.title)}</strong><small>${esc(x.value)}</small></a>`).join('');
+ document.getElementById('contact-list').innerHTML=d.contact.map(x=>{
+  const icon=contactIcons[x.title]||'fa-solid fa-link';
+  const external=x.url.startsWith('http');
+  return `
+   <a class="contact-link" href="${esc(safeUrl(x.url))}" ${external?'target="_blank" rel="noopener noreferrer"':''}>
+    <i class="${icon}" aria-hidden="true"></i>
+    <span class="contact-text">
+     <strong>${esc(x.title)}</strong>
+     <small>${esc(x.value)}</small>
+    </span>
+   </a>`;
+ }).join('');
 
- document.getElementById('footer').innerHTML=`<figure class="footer-myna"><img src="../assets/portfolio/common-myna.webp" alt="Common Myna" loading="lazy"><figcaption>${esc(d.siteNote)}</figcaption></figure>© ${new Date().getFullYear()} Yuki Aritake · <a href="../">Home</a>`;
+ document.getElementById('footer').innerHTML=`
+  <figure class="footer-myna">
+   <img src="../assets/portfolio/common-myna.webp" alt="Common Myna" loading="lazy">
+   <figcaption>${esc(d.siteNote)}</figcaption>
+  </figure>
+  © ${new Date().getFullYear()} Yuki Aritake · <a href="../">Home</a>`;
 }
 
 init().catch(e=>{
- document.querySelector('main').insertAdjacentHTML('beforeend',`<p class="notice">ページ情報を読み込めませんでした。ローカル確認時は README の手順でWebサーバーを起動してください。</p>`);
+ document.querySelector('main').insertAdjacentHTML('beforeend',
+  '<p class="notice">ページ情報を読み込めませんでした。ローカル確認時は README の手順でWebサーバーを起動してください。</p>'
+ );
  console.error(e);
 });
 </script>

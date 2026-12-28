@@ -1,3 +1,4 @@
+
 [
   {
     "id": "glide",
@@ -9,12 +10,7 @@
     "imageAlt": "GLIDE wind haptics system demonstration",
     "team": "Tokyo University of Technology",
     "role": "First Author / Researcher / System Developer",
-    "tags": [
-      "HCI",
-      "XR",
-      "Wind Haptics",
-      "Avian Embodiment"
-    ],
+    "tags": ["HCI", "XR", "Wind Haptics", "Avian Embodiment"],
     "description": {
       "ja": "自己運動によって生じる風と、周囲の環境を表現する風を独立した2つの風チャネルで提示するマルチチャネル風覚提示システム。ユーザーはアホウドリとなってVR空間を飛行し、風を触覚的なナビゲーション情報として利用する。",
       "en": "A multi-channel wind display that separates self-motion-induced airflow from environmental airflow using two independent wind channels. Users embody an albatross and navigate invisible wind structures through touch in VR."
@@ -56,20 +52,15 @@
   },
   {
     "id": "hayatsubasa",
-    "title": "Hayatsubasa",
-    "subtitle": "ハヤツバサ — 羽ばたけ！飛び込め！鳥になれ！！",
+    "title": "ハヤツバサ",
+    "subtitle": "羽ばたけ！飛び込め！鳥になれ！！",
     "category": "game",
     "year": 2025,
     "image": "../assets/projects/hayatsubasa.webp",
-    "imageAlt": "Hayatsubasa embodied VR bird flight game",
+    "imageAlt": "ハヤツバサ embodied VR bird flight game",
     "team": "クロウバー",
     "role": "Project Lead / Producer / Programmer / Voice Actor",
-    "tags": [
-      "VR Game",
-      "Bird Flight",
-      "Avian Embodiment",
-      "Quest 3"
-    ],
+    "tags": ["VR Game", "Bird Flight", "Avian Embodiment", "Quest 3"],
     "description": {
       "ja": "うちわ型コントローラーと風を組み合わせ、言語不要で直感的に鳥になれることを目指した体感型VRフライトゲーム。身体動作と風覚提示を組み合わせ、鳥として空を飛ぶ体験を制作。",
       "en": "An embodied VR bird-flight game combining intuitive uchiwa controllers and physical wind feedback, designed to let players become a bird without language."
@@ -120,22 +111,16 @@
   {
     "id": "torima-headbang",
     "title": "TORIMA HEADBANG",
-    "subtitle": "トリマヘドバン",
+    "subtitle": "とりま、ヘドバンしようぜ！",
     "category": "game",
     "year": 2026,
     "image": "../assets/projects/torima-headbang.webp",
     "imageAlt": "TORIMA HEADBANG bird-themed VR rhythm action game",
     "team": "鳥蛮族",
-    "role": "Project Lead / Producer / Programmer / Sound / Voice Actor",
-    "tags": [
-      "VR Game",
-      "Rhythm Action",
-      "Game Jam",
-      "Birds"
-    ],
+    "tags": ["VR Game", "Rhythm Action", "Game Jam", "Birds"],
     "description": {
-      "ja": "鳥×ヘドバン×スケートボードを組み合わせたVRリズムアクションゲーム。4人チームで制作し、プログラミングを担当。BitSummit Game Jamでの受賞後、GG祭や東京ゲームショウなどへ出展。",
-      "en": "A VR rhythm-action game combining birds, headbanging and skateboarding. Created by a four-person team; responsible for programming, production and project leadership."
+      "ja": "冠羽を持つ鳥のギャングとなり、BGMのビートに合わせてヘドバンしながらミニスケボーでストリートを疾走するVRリズムランアクション。メニュー選択からリザルト画面までヘドバンだけで操作できるハンズフリー体験を実現。HMDがない環境でもマウスやスペースキーでプレイできる。",
+      "en": "Become a crested bird gangster and race through the streets on a mini skateboard, headbanging to the beat of the BGM in this VR rhythm-run action game. The entire experience, from menu selection to the results screen, can be controlled through headbanging alone. It can also be played with a mouse or the Space key in environments without a VR headset."
     },
     "highlights": [
       "BitSummit Game Jam 2026 — STUDENT GAMEJAM AWARD",
@@ -210,17 +195,12 @@
     "year": 2021,
     "team": "Solo",
     "role": "Solo Developer",
-    "tags": [
-      "HSP3",
-      "Solo Development"
-    ],
+    "tags": ["HSP3", "Solo Development"],
     "description": {
       "ja": "「ロックマンエグゼ」シリーズに強い影響を受けた、カード型バトルアクションゲーム。改造した武器「バトルデータ」と戦闘を支援する「モジュール」を駆使して、サイバーハイウェイにはびこるウイルスと戦う。PvPモードも搭載。",
       "en": "A card-based battle action game inspired by the Mega Man Battle Network series. Use modified Battle Data weapons and support Modules to defeat viruses across the Cyber Highway, or challenge another player in PvP."
     },
-    "highlights": [
-      "HSP Program Contest 2021 — Student Award"
-    ],
+    "highlights": ["HSP Program Contest 2021 — Student Award"],
     "links": [
       {
         "title": "HSP Program Contest",
@@ -241,17 +221,12 @@
     "year": 2022,
     "team": "Solo",
     "role": "Solo Developer",
-    "tags": [
-      "HSP3",
-      "Solo Development"
-    ],
+    "tags": ["HSP3", "Solo Development"],
     "description": {
       "ja": "SDGsへの関心向上を目的としたブラウザシミュレーションゲーム。17の目標それぞれの達成度を表す花びらを、SDGsに貢献するさまざまな「アクション」で育て、最後に「ゴールフラワー」を咲かせる。高校時代に取り組んだSDGs研究・発表活動の中心となった作品。",
       "en": "A browser-based simulation game designed to raise awareness of the SDGs. Take actions that contribute to the 17 goals, grow a petal for each goal, and make the Goal Flower bloom. This was the central project behind my SDGs research and presentations during high school."
     },
-    "highlights": [
-      "HSP Program Contest 2022 — Student Award"
-    ],
+    "highlights": ["HSP Program Contest 2022 — Student Award"],
     "links": [
       {
         "title": "SoupSeed / Game Details",
@@ -279,17 +254,12 @@
     "year": 2024,
     "team": "Team 1",
     "role": "Project Lead",
-    "tags": [
-      "XR",
-      "STYLY"
-    ],
+    "tags": ["XR", "STYLY"],
     "description": {
       "ja": "渋谷スクランブル交差点を舞台にしたARゲーム制作イベント「CREATIVE JAM × THE CITY」で制作したSTYLY XR作品。街とデジタルコンテンツを重ねる企画に、Team 1のProject Leadとして参加。",
       "en": "A STYLY XR experience created for CREATIVE JAM × THE CITY, an event focused on making AR games around Shibuya Scramble Crossing. Participated as Project Lead of Team 1."
     },
-    "highlights": [
-      "CREATIVE JAM × THE CITY — November 24, 2024"
-    ],
+    "highlights": ["CREATIVE JAM × THE CITY — November 24, 2024"],
     "links": [
       {
         "title": "STYLY Gallery",
@@ -317,18 +287,12 @@
     "year": 2025,
     "team": "Cyberd",
     "role": "Project Lead / Programmer",
-    "tags": [
-      "Game Jam",
-      "Birds"
-    ],
+    "tags": ["Game Jam", "Birds"],
     "description": {
       "ja": "自然と機械が対立する世界を舞台にした3Dバトルアクションゲーム。フクロウ「ガウル」となって空を飛び、機械生命体「ドロフィア」を撃退する。チームCyberdでProject Lead・Programmerを担当。",
       "en": "A 3D battle-action game set in a world where nature and machines are at odds. Take flight as Gaur the owl and fight back against the machine lifeforms known as Drophia. Project Lead and Programmer on Team Cyberd."
     },
-    "highlights": [
-      "Game Pit Tokyo 2025 — Voting 2nd Place",
-      "Game³ 2025"
-    ],
+    "highlights": ["Game Pit Tokyo 2025 — Voting 2nd Place", "Game³ 2025"],
     "links": [
       {
         "title": "Game Creators Koshien",
@@ -356,17 +320,12 @@
     "year": 2025,
     "team": "チーム5「昭和百年」",
     "role": "Producer / Programmer",
-    "tags": [
-      "Global Game Jam",
-      "Game Jam"
-    ],
+    "tags": ["Global Game Jam", "Game Jam"],
     "description": {
       "ja": "「Bubble」をテーマにしたGlobal Game Jam 2025で制作したクイズゲーム。バブルソートをモチーフに、2枚の画像を見比べて大きい・高い・長いものを選ぶ。間違えると「バブル世代」が崩壊してしまう。",
       "en": "Created with Team 5 “昭和百年” for Global Game Jam 2025, themed “Bubble.” Just like bubble sort, keep choosing the bigger, taller, or longer image out of the two! If you make a mistake, the “bubble” generation will collapse!"
     },
-    "highlights": [
-      "Global Game Jam 2025"
-    ],
+    "highlights": ["Global Game Jam 2025"],
     "links": [
       {
         "title": "Global Game Jam",
@@ -375,7 +334,9 @@
         "icon": "fa-solid fa-globe",
         "color": "#0077cc"
       }
-    ]
+    ],
+    "image": "../assets/projects/bubbly-de-show.webp",
+    "imageAlt": "バブリー DE SHOW Global Game Jam quiz game"
   },
   {
     "id": "mokk-n-roll",
@@ -385,16 +346,12 @@
     "year": 2025,
     "team": "Cyberd",
     "role": "Project Lead / Programmer",
-    "tags": [
-      "Game Jam"
-    ],
+    "tags": ["Game Jam"],
     "description": {
       "ja": "マウスでキャラクターの体を回転させ、2回だけ撃てる空気砲の反動を利用して飛び進む2Dゆるふわプラットフォーマー。ゴールではおもちゃとツーショットを撮影する。CyberdでProject Lead・Programmerを担当し、マーベラスゲームジャム2025で準優秀賞。",
       "en": "A lighthearted 2D physics platformer. Rotate the character with the mouse and use the recoil from two air-cannon shots to propel yourself toward the goal, where you take a photo with a toy. Developed with Cyberd; received the runner-up award at Marvelous Game Jam 2025."
     },
-    "highlights": [
-      "Marvelous Game Jam 2025 — Runner-up"
-    ],
+    "highlights": ["Marvelous Game Jam 2025 — Runner-up"],
     "links": [
       {
         "title": "Marvelous Game Jam 2025 — Event & Games",
@@ -421,11 +378,7 @@
     "category": "game",
     "team": "Team production",
     "role": "Lead Narrative Designer / Artist / Game Designer",
-    "tags": [
-      "RPG",
-      "Narrative Design",
-      "Birds"
-    ],
+    "tags": ["RPG", "Narrative Design", "Birds"],
     "description": {
       "ja": "友人との別れをきっかけに、自己発見や成長、喪失との向き合い方を描く物語主導型RPG。現代の東京郊外を舞台に、会話や独白を軸にしたターン制バトルで、言葉によって絶望を乗り越え希望を見いだしていく。ドイツ・日本・メキシコの学生による国際共同制作で、シナリオ・アート・ゲームデザインを担当。",
       "en": "A narrative-driven RPG about personal growth, self-discovery and coping with the loss of a friend. Set in a modern Tokyo suburb, it uses dialogue-based turn combat to explore how words can overcome despair and offer hope. An international collaboration between students in Germany, Japan and Mexico; responsible for narrative design, art and game design."
@@ -452,17 +405,12 @@
     "year": 2026,
     "team": "チーム2「Dr. Beak Studio」",
     "role": "Project Lead / Programmer",
-    "tags": [
-      "Global Game Jam",
-      "Game Jam"
-    ],
+    "tags": ["Global Game Jam", "Game Jam"],
     "description": {
       "ja": "「Mask」をテーマにしたGlobal Game Jam 2026で、東京工科大学会場のチーム2「Dr. Beak Studio」と制作した2Dカジュアルゲーム。本に夢中な女の子に見つからないよう、カメレオンの「Mask」能力で家具や背景に擬態し、部屋からの脱出を目指す。",
       "en": "Created with Team 2 “Dr. Beak Studio” at the Tokyo University of Technology venue for Global Game Jam 2026, themed “Mask.” Play as a chameleon and use the Mask ability to blend into furniture and the background while sneaking past a girl reading a book."
     },
-    "highlights": [
-      "Global Game Jam 2026"
-    ],
+    "highlights": ["Global Game Jam 2026"],
     "links": [
       {
         "title": "Global Game Jam",
