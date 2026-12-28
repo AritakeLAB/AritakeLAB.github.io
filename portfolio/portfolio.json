@@ -3,7 +3,7 @@
     "name": "Yuki ARITAKE",
     "nameJa": "有竹 祐樹",
     "reading": "ありたけ ゆうき / ARITAKE, Yuki",
-    "age": "23（2026年12月現在）",
+    "age": "22歳",
     "role": "Game Developer & VR/HCI Researcher",
     "roleJa": "ゲーム開発者・VR/HCI研究者",
     "tagline": "「鳥になる」体験をVRと風で創る",
@@ -28,8 +28,8 @@
       "ゲームを作ること、研究すること、鳥になることが大好きです。「鳥になる」体験をVRと風で創ることを目指しています。",
       "東京工科大学大学院 バイオ・情報メディア研究科 メディアサイエンス専攻 博士前期課程1年の有竹祐樹です。ゲーム開発とインタラクション研究を軸に、「鳥になる」体験をVRと風で創ることを目指しています。学士・修士一貫早期修了プログラムを利用し、学部課程を3.5年で修了しました。",
       "高校時代からSDGsをテーマとしたゲーム開発や学会発表を経験し、ゲームの社会的影響力と教育的可能性を実感しました。大学では多数の制作チームでプロジェクトリードやプロデューサーを務め、「鳥になること」の探求、XR技術、ゲーム制作に取り組んでいます。",
-      "体感型VRフライトゲーム『ハヤツバサ』では、プロジェクトリード兼プロデューサー・プランナー・プログラマー・ボイスアクターとしてプロジェクトを牽引しました。本作はゲームクリエイター甲子園2025でファイナリストに選出され、総合賞 佳作、NTTドコモ賞、中林寿文賞を受賞しました。展示会でプレイヤーに直接体験してもらい、その反応やフィードバックを次の開発につなげることも大切にしています。",
-      "ゲーム開発では『TORIMA HEADBANG』も手がけ、BitSummit Game Jam 2026でSTUDENT GAMEJAM AWARDを受賞しました。その後、TikTok for Gaming GG祭2026や東京ゲームショウ2026に出展し、Mogura VR News、4Gamer、ニコニコニュース、BS朝日などで作品を紹介していただきました。『ハヤツバサ』もテレビ東京「いいｅｅｅｅｅパーク」で紹介されました。",
+      "体感型VRフライトゲーム『ハヤツバサ』では、プロジェクトリード兼プロデューサー・プランナー・プログラマー・ボイスアクターとしてプロジェクトを牽引しました。本作はゲームクリエイター甲子園2025でファイナリストに選出され、総合賞 佳作、NTTドコモ賞、中林寿文賞を受賞しました。展示会でプレイヤーに直接体験してもらい、その反応やフィードバックを次の開発につなげることも大切にしています。また、格闘ゲームのキャラクターボイスも担当しており、作品公開後に詳細を掲載予定です。",
+      "ゲーム開発では『TORIMA HEADBANG』も手がけ、BitSummit Game Jam 2026でSTUDENT GAMEJAM AWARDを受賞しました。その後、TikTok for Gaming GG祭2026や東京ゲームショウ2026に出展し、Mogura VR News、4Gamer、ニコニコニュース、BS朝日などで作品を紹介していただきました。『ハヤツバサ』はテレビ東京「いいｅｅｅｅｅパーク」に加え、TOKYO MX1『野田クリの野望』の「若武者ゲー道」でも紹介されました。",
       "学術面では、行為主体感と環境実在感の両立に向けたマルチチャネル風覚提示システム『GLIDE』を研究しています。HMDに取り付けたファンと外部の大型ファンを用いて、自分の移動による風と周囲の環境を表現する風を分離して提示するシステムです。情報処理学会インタラクション2026でのデモ発表に続き、SIGGRAPH Asia 2026 Emerging Technologiesに論文が採択され、クアラルンプールでのデモ展示とEmerging Technologies Talkでの口頭プレゼンテーションを行いました。",
       "技術面では、UnityやUnreal Engineを用いた3Dゲーム開発を主軸に、VR・ARコンテンツ開発、Arduinoを用いたデバイス制作、宣伝用の2D素材や動画制作まで幅広く手がけています。タイのシラパコーン大学での国際交流ワークショップや、ドイツ・メキシコの学生との長期ゲームジャムなど、国内外のチームで制作・発表を経験してきました。",
       "いつの日か鳥になる未来を創るために、研究者とクリエイターの両方の視点から、人々に新しい「羽ばたき」の体験を届けていきます。"
@@ -53,7 +53,7 @@
       },
       {
         "title": "TV & Media Features",
-        "detail": "テレビ東京・BS朝日・ニコニコニュース・Mogura VR News・4Gamer"
+        "detail": "テレビ東京・TOKYO MX1・BS朝日・ニコニコニュース・Mogura VR News・4Gamer"
       },
       {
         "title": "インタラクション2026",
@@ -182,16 +182,18 @@
       "date": "2026/12/01–04",
       "event": "SIGGRAPH Asia 2026 – Emerging Technologies",
       "title": "GLIDE: Multi-Channel Wind Display Separating Self-Motion and Environmental Airflow",
-      "detail": "論文採択・Emerging Technologiesでのインタラクティブデモ展示。展示会場：Exhibition Hall 7AB, Level 3。Kuala Lumpur Convention Centre, Kuala Lumpur, Malaysia。",
-      "url": "https://doi.org/10.1145/3829251.3839411"
-    },
-    {
-      "date": "2026/12/02 13:09–13:17 (GMT+8)",
-      "event": "SIGGRAPH Asia 2026 – Emerging Technologies Talk 2",
-      "title": "GLIDE: Multi-Channel Wind Display Separating Self-Motion and Environmental Airflow",
-      "detail": "口頭プレゼンテーション。Exhibition Halls 6ABC, Talk Stage, Level 1。Contributors: Yuki Aritake, Wataru Kurihara, Koji Mikami（Tokyo University of Technology）。",
-      "url": "https://doi.org/10.1145/3829251.3839411",
-      "abstract": "GLIDE physically separates self-motion and environmental airflow using two independent wind channels: a face-mounted fan for speed-dependent wind and a body-scale fan for spatial airflow. Users embody an albatross and navigate invisible wind structures through touch, exploring wind as a navigational information medium in VR."
+      "detail": "論文採択・インタラクティブデモ展示（Exhibition Hall 7AB, Level 3）および口頭プレゼンテーション（Emerging Technologies Talk 2、12月2日 13:09–13:17、Exhibition Halls 6ABC, Talk Stage, Level 1）。Kuala Lumpur Convention Centre, Malaysia。",
+      "abstract": "GLIDE physically separates self-motion and environmental airflow using two independent wind channels: a face-mounted fan for speed-dependent wind and a body-scale fan for spatial airflow. Users embody an albatross and navigate invisible wind structures through touch, exploring wind as a navigational information medium in VR.",
+      "links": [
+        {
+          "title": "論文・デモ展示",
+          "url": "https://doi.org/10.1145/3829251.3839411"
+        },
+        {
+          "title": "口頭プレゼンテーション",
+          "url": "https://sa2026.conference-schedule.org/presentation/?id=emt_119&sess=sess276"
+        }
+      ]
     }
   ],
   "gameEvents": [
@@ -213,7 +215,7 @@
       "date": "令和7年1月26日",
       "event": "Global Game Jam 2025",
       "project": "バブリー DE SHOW",
-      "detail": "東京工科大学、チーム制作（昭和百年）",
+      "detail": "チーム5「昭和百年」として制作",
       "url": "https://globalgamejam.org/games/2025/hafuri-de-show-6"
     },
     {
@@ -305,7 +307,7 @@
       "date": "令和8年1月30日",
       "event": "Global Game Jam 2026",
       "project": "Blend in, get out",
-      "detail": "東京工科大学、チーム制作（Dr. Beak Studio）",
+      "detail": "東京工科大学会場、チーム2「Dr. Beak Studio」として制作",
       "url": "https://globalgamejam.org/games/2026/dr-beak-studio-0"
     },
     {
@@ -361,6 +363,15 @@
     }
   ],
   "media": [
+    {
+      "date": "2026/11/17 20:57～",
+      "type": "TV",
+      "outlet": "TOKYO MX1",
+      "title": "野田クリの野望 — 若武者ゲー道",
+      "project": "ハヤツバサ",
+      "detail": "番組内で『ハヤツバサ』を紹介",
+      "url": "https://x.com/Hayatsubasa_tut/status/2122968490739167296"
+    },
     {
       "date": "2026/02/22 22:48～",
       "type": "TV",
@@ -657,7 +668,8 @@
       "title": "ボイスアクター",
       "items": [
         "ゲーム内音声、ゲームPVのナレーション等",
-        "日本語・英語に対応"
+        "日本語・英語に対応",
+        "格闘ゲームのキャラクターボイスを担当。作品公開後に作品名・役名などの詳細を追記予定。"
       ]
     },
     {

@@ -20,9 +20,7 @@
       "en": "A multi-channel wind display that separates self-motion-induced airflow from environmental airflow using two independent wind channels. Users embody an albatross and navigate invisible wind structures through touch in VR."
     },
     "highlights": [
-      "SIGGRAPH Asia 2026 — Emerging Technologies paper publication",
-      "SIGGRAPH Asia 2026 — Interactive demonstration exhibition",
-      "SIGGRAPH Asia 2026 — Emerging Technologies Talk 2 (oral presentation)",
+      "SIGGRAPH Asia 2026 — Emerging Technologies 採択・デモ展示・口頭発表",
       "IPSJ Interaction 2026 — Demo presentation"
     ],
     "links": [
@@ -217,8 +215,8 @@
       "Solo Development"
     ],
     "description": {
-      "ja": "HSPプログラムコンテスト2021に応募した個人制作ゲーム。",
-      "en": "A solo-developed game submitted to the HSP Program Contest 2021."
+      "ja": "「ロックマンエグゼ」シリーズに強い影響を受けた、カード型バトルアクションゲーム。改造した武器「バトルデータ」と戦闘を支援する「モジュール」を駆使して、サイバーハイウェイにはびこるウイルスと戦う。PvPモードも搭載。",
+      "en": "A card-based battle action game inspired by the Mega Man Battle Network series. Use modified Battle Data weapons and support Modules to defeat viruses across the Cyber Highway, or challenge another player in PvP."
     },
     "highlights": [
       "HSP Program Contest 2021 — Student Award"
@@ -231,7 +229,9 @@
         "icon": "fa-solid fa-globe",
         "color": "#0077cc"
       }
-    ]
+    ],
+    "image": "../assets/projects/mmch.webp",
+    "imageAlt": "Mr.Matsuda’s Cyber Highway card battle action game"
   },
   {
     "id": "17-mai-no-hanabira",
@@ -246,13 +246,20 @@
       "Solo Development"
     ],
     "description": {
-      "ja": "HSPプログラムコンテスト2022に応募した個人制作ゲーム。",
-      "en": "A solo-developed game submitted to the HSP Program Contest 2022."
+      "ja": "SDGsへの関心向上を目的としたブラウザシミュレーションゲーム。17の目標それぞれの達成度を表す花びらを、SDGsに貢献するさまざまな「アクション」で育て、最後に「ゴールフラワー」を咲かせる。高校時代に取り組んだSDGs研究・発表活動の中心となった作品。",
+      "en": "A browser-based simulation game designed to raise awareness of the SDGs. Take actions that contribute to the 17 goals, grow a petal for each goal, and make the Goal Flower bloom. This was the central project behind my SDGs research and presentations during high school."
     },
     "highlights": [
       "HSP Program Contest 2022 — Student Award"
     ],
     "links": [
+      {
+        "title": "SoupSeed / Game Details",
+        "description": "Official game entry",
+        "url": "https://dev.onionsoft.net/seed/info.ax?id=2271",
+        "icon": "fa-solid fa-globe",
+        "color": "#0077cc"
+      },
       {
         "title": "Video",
         "description": "作品紹介動画",
@@ -260,7 +267,9 @@
         "icon": "fa-brands fa-youtube",
         "color": "#dc2626"
       }
-    ]
+    ],
+    "image": "../assets/projects/17ps.webp",
+    "imageAlt": "17 petals growing into a Goal Flower in the SDGs browser game"
   },
   {
     "id": "cybuya-hub",
@@ -275,8 +284,8 @@
       "STYLY"
     ],
     "description": {
-      "ja": "CREATIVE JAM ✕ THE CITYで制作したチーム作品。",
-      "en": "A team project created for CREATIVE JAM × THE CITY."
+      "ja": "渋谷スクランブル交差点を舞台にしたARゲーム制作イベント「CREATIVE JAM × THE CITY」で制作したSTYLY XR作品。街とデジタルコンテンツを重ねる企画に、Team 1のProject Leadとして参加。",
+      "en": "A STYLY XR experience created for CREATIVE JAM × THE CITY, an event focused on making AR games around Shibuya Scramble Crossing. Participated as Project Lead of Team 1."
     },
     "highlights": [
       "CREATIVE JAM × THE CITY — November 24, 2024"
@@ -296,7 +305,9 @@
         "icon": "fa-solid fa-calendar",
         "color": "#64748b"
       }
-    ]
+    ],
+    "image": "../assets/projects/cybuya-hub.webp",
+    "imageAlt": "Cybuya.Hub STYLY XR project"
   },
   {
     "id": "natures-birdian",
@@ -311,8 +322,8 @@
       "Birds"
     ],
     "description": {
-      "ja": "チームCyberdで制作したゲーム。Game Pit Tokyo 2025で投票2位。",
-      "en": "A team game developed with Cyberd; placed second by vote at Game Pit Tokyo 2025."
+      "ja": "自然と機械が対立する世界を舞台にした3Dバトルアクションゲーム。フクロウ「ガウル」となって空を飛び、機械生命体「ドロフィア」を撃退する。チームCyberdでProject Lead・Programmerを担当。",
+      "en": "A 3D battle-action game set in a world where nature and machines are at odds. Take flight as Gaur the owl and fight back against the machine lifeforms known as Drophia. Project Lead and Programmer on Team Cyberd."
     },
     "highlights": [
       "Game Pit Tokyo 2025 — Voting 2nd Place",
@@ -333,7 +344,9 @@
         "icon": "fa-solid fa-trophy",
         "color": "#d97706"
       }
-    ]
+    ],
+    "image": "../assets/projects/natures-birdian.webp",
+    "imageAlt": "Nature’s Birdian 3D flying battle action game"
   },
   {
     "id": "bubbly-de-show",
@@ -341,15 +354,15 @@
     "subtitle": "Team 昭和百年",
     "category": "game",
     "year": 2025,
-    "team": "昭和百年",
+    "team": "チーム5「昭和百年」",
     "role": "Producer / Programmer",
     "tags": [
       "Global Game Jam",
       "Game Jam"
     ],
     "description": {
-      "ja": "Global Game Jam 2025で東京工科大学チーム「昭和百年」と制作した作品。",
-      "en": "A game created with team Showa Hyakunen at Global Game Jam 2025."
+      "ja": "「Bubble」をテーマにしたGlobal Game Jam 2025で制作したクイズゲーム。バブルソートをモチーフに、2枚の画像を見比べて大きい・高い・長いものを選ぶ。間違えると「バブル世代」が崩壊してしまう。",
+      "en": "Created with Team 5 “昭和百年” for Global Game Jam 2025, themed “Bubble.” Just like bubble sort, keep choosing the bigger, taller, or longer image out of the two! If you make a mistake, the “bubble” generation will collapse!"
     },
     "highlights": [
       "Global Game Jam 2025"
@@ -376,21 +389,30 @@
       "Game Jam"
     ],
     "description": {
-      "ja": "マーベラスゲームジャム2025で制作したチーム作品。",
-      "en": "A team project created for Marvelous Game Jam 2025."
+      "ja": "マウスでキャラクターの体を回転させ、2回だけ撃てる空気砲の反動を利用して飛び進む2Dゆるふわプラットフォーマー。ゴールではおもちゃとツーショットを撮影する。CyberdでProject Lead・Programmerを担当し、マーベラスゲームジャム2025で準優秀賞。",
+      "en": "A lighthearted 2D physics platformer. Rotate the character with the mouse and use the recoil from two air-cannon shots to propel yourself toward the goal, where you take a photo with a toy. Developed with Cyberd; received the runner-up award at Marvelous Game Jam 2025."
     },
     "highlights": [
       "Marvelous Game Jam 2025 — Runner-up"
     ],
     "links": [
       {
-        "title": "Marvelous Game Jam",
-        "description": "作品ページ",
+        "title": "Marvelous Game Jam 2025 — Event & Games",
+        "description": "Event overview and game showcase",
+        "url": "https://gamejam.marv.jp/202503/index.html",
+        "icon": "fa-solid fa-globe",
+        "color": "#0077cc"
+      },
+      {
+        "title": "Play もっくんろーる",
+        "description": "Direct game page",
         "url": "https://gamejam.marv.jp/project/202503/cyberd/",
         "icon": "fa-solid fa-globe",
         "color": "#0077cc"
       }
-    ]
+    ],
+    "image": "../assets/projects/mock-n-roll.webp",
+    "imageAlt": "もっくんろーる 2D physics platformer"
   },
   {
     "id": "feather-beyond",
@@ -405,8 +427,8 @@
       "Birds"
     ],
     "description": {
-      "ja": "喪失と受容をテーマにした内省的なRPG。チーム制作でシナリオ・アート・ゲームデザインを担当。",
-      "en": "An introspective RPG about loss and acceptance. Responsible for narrative direction, art and game design."
+      "ja": "友人との別れをきっかけに、自己発見や成長、喪失との向き合い方を描く物語主導型RPG。現代の東京郊外を舞台に、会話や独白を軸にしたターン制バトルで、言葉によって絶望を乗り越え希望を見いだしていく。ドイツ・日本・メキシコの学生による国際共同制作で、シナリオ・アート・ゲームデザインを担当。",
+      "en": "A narrative-driven RPG about personal growth, self-discovery and coping with the loss of a friend. Set in a modern Tokyo suburb, it uses dialogue-based turn combat to explore how words can overcome despair and offer hope. An international collaboration between students in Germany, Japan and Mexico; responsible for narrative design, art and game design."
     },
     "highlights": [],
     "links": [
@@ -417,7 +439,10 @@
         "icon": "fa-brands fa-itch-io",
         "color": "#fa5c5c"
       }
-    ]
+    ],
+    "image": "../assets/projects/feather-beyond.webp",
+    "imageAlt": "Feather Beyond narrative pixel-art RPG",
+    "year": 2025
   },
   {
     "id": "blend-in-get-out",
@@ -425,15 +450,15 @@
     "subtitle": "Team Dr. Beak Studio",
     "category": "game",
     "year": 2026,
-    "team": "Dr. Beak Studio",
+    "team": "チーム2「Dr. Beak Studio」",
     "role": "Project Lead / Programmer",
     "tags": [
       "Global Game Jam",
       "Game Jam"
     ],
     "description": {
-      "ja": "Global Game Jam 2026で東京工科大学チーム「Dr. Beak Studio」と制作した作品。",
-      "en": "A game developed with Dr. Beak Studio at Global Game Jam 2026."
+      "ja": "「Mask」をテーマにしたGlobal Game Jam 2026で、東京工科大学会場のチーム2「Dr. Beak Studio」と制作した2Dカジュアルゲーム。本に夢中な女の子に見つからないよう、カメレオンの「Mask」能力で家具や背景に擬態し、部屋からの脱出を目指す。",
+      "en": "Created with Team 2 “Dr. Beak Studio” at the Tokyo University of Technology venue for Global Game Jam 2026, themed “Mask.” Play as a chameleon and use the Mask ability to blend into furniture and the background while sneaking past a girl reading a book."
     },
     "highlights": [
       "Global Game Jam 2026"
@@ -445,7 +470,16 @@
         "url": "https://globalgamejam.org/games/2026/dr-beak-studio-0",
         "icon": "fa-solid fa-globe",
         "color": "#0077cc"
+      },
+      {
+        "title": "Play on itch.io",
+        "description": "Browser game",
+        "url": "https://aritakelab.itch.io/blend-in-get-out",
+        "icon": "fa-brands fa-itch-io",
+        "color": "#fa5c5c"
       }
-    ]
+    ],
+    "image": "../assets/projects/blend-in-get-out.webp",
+    "imageAlt": "Blend in, get out chameleon stealth game"
   }
 ]
