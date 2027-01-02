@@ -56,7 +56,6 @@ body:has(.portfolio-page){padding:10px}
 .portfolio-page .footer-myna img{display:block;width:min(100%,220px);max-height:150px;object-fit:contain}
 .portfolio-page .footer-myna figcaption{font-size:.72rem;color:var(--muted)}
 .portfolio-page .personal-category{margin:0 0 5px;font-size:.65rem;letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
-.portfolio-page .personal-status{display:inline-block}
 .portfolio-page .personal-note{margin-top:5px}
 .portfolio-page .personal-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:7px}
 .portfolio-page .personal-links a{font-size:.72rem}
@@ -120,14 +119,6 @@ body:has(.portfolio-page){padding:10px}
 <div class="list" id="publication-list"></div>
 </section>
 
-<section class="section" id="creative">
-<div class="section-head"><div>
-<p class="eyebrow">Other Creative Works</p>
-<h2>映像・音楽・記事</h2>
-</div></div>
-<div class="grid" id="creative-list"></div>
-</section>
-
 <section class="section" id="research">
 <div class="section-head"><div>
 <p class="eyebrow">Presentations &amp; Exhibitions</p>
@@ -135,6 +126,18 @@ body:has(.portfolio-page){padding:10px}
 <p>高校時代のSDGs研究発表は、すべてブラウザゲーム『17まいのはなびら』の開発・評価に関連するものです。</p>
 </div></div>
 <div class="list" id="research-list"></div>
+</section>
+
+<section class="section" id="awards">
+<div class="section-head"><div>
+<p class="eyebrow">Awards</p>
+<h2>受賞</h2>
+</div></div>
+<div class="two-col">
+<div><h3>研究</h3><div class="list" id="awards-research"></div></div>
+<div><h3>ゲーム制作</h3><div class="list" id="awards-game"></div></div>
+<div><h3>その他</h3><div class="list" id="awards-other"></div></div>
+</div>
 </section>
 
 <section class="section" id="game-events">
@@ -154,16 +157,21 @@ body:has(.portfolio-page){padding:10px}
 <div class="list" id="media-list"></div>
 </section>
 
-<section class="section" id="awards">
+<section class="section" id="creative">
 <div class="section-head"><div>
-<p class="eyebrow">Awards</p>
-<h2>受賞</h2>
+<p class="eyebrow">Other Creative Works</p>
+<h2>映像・音楽・執筆</h2>
 </div></div>
-<div class="two-col">
-<div><h3>研究</h3><div class="list" id="awards-research"></div></div>
-<div><h3>ゲーム制作</h3><div class="list" id="awards-game"></div></div>
-<div><h3>その他</h3><div class="list" id="awards-other"></div></div>
-</div>
+<div class="grid" id="creative-list"></div>
+</section>
+
+<section class="section" id="services">
+<div class="section-head"><div>
+<p class="eyebrow">Work With Me</p>
+<h2>依頼 / Services</h2>
+<p>記載のない内容もお気軽にご相談ください。</p>
+</div></div>
+<div class="grid" id="service-list"></div>
 </section>
 
 <section class="section" id="other-records">
@@ -176,15 +184,6 @@ body:has(.portfolio-page){padding:10px}
 <div><h3>資格・検定</h3><div class="list" id="qualification-list"></div></div>
 <div><h3>その他の活動</h3><div class="list" id="other-activity-list"></div></div>
 </div>
-</section>
-
-<section class="section" id="services">
-<div class="section-head"><div>
-<p class="eyebrow">Work With Me</p>
-<h2>依頼 / Services</h2>
-<p>記載のない内容もお気軽にご相談ください。</p>
-</div></div>
-<div class="grid" id="service-list"></div>
 </section>
 
 <section class="section" id="personal">
@@ -305,12 +304,6 @@ async function init(){
 
  fillList('publication-list',d.publications,x=>item(x.title,x.type,x.authors,x.url));
 
- fillList('creative-list',d.creativeWorks,x=>`
-  <article class="card">
-   <p class="eyebrow">${esc(x.category)}</p>
-   <h3 class="card-title">${link(x.url,x.name)}</h3>
-  </article>`);
-
  fillList('research-list',d.researchActivities,researchItem);
 
  fillList('game-event-list',d.gameEvents,x=>
@@ -328,6 +321,12 @@ async function init(){
    `<p class="media-social"><a href="${esc(safeUrl(x.social))}" target="_blank" rel="noopener noreferrer">Xでの告知 ↗</a></p></article>`
   );
  });
+
+ fillList('creative-list',d.creativeWorks,x=>`
+  <article class="card">
+   <p class="eyebrow">${esc(x.category)}</p>
+   <h3 class="card-title">${link(x.url,x.name)}</h3>
+  </article>`);
 
  for(const [k,id] of [
   ['research','awards-research'],
@@ -354,8 +353,7 @@ async function init(){
  fillList('personal-list',d.personalActivities,x=>`
   <article class="list-item">
    ${x.category?`<p class="personal-category">${esc(x.category)}</p>`:''}
-   ${x.status?`<span class="badge badge-warning personal-status">${esc(x.status)}</span>`:''}
-   <h3 style="margin-top:8px">${esc(x.event)}</h3>
+   <h3>${esc(x.event)}</h3>
    ${x.date?`<span class="date">${esc(x.date)}</span>`:''}
    ${x.activity?`<p>${esc(x.activity)}</p>`:''}
    ${x.note?`<p class="tiny personal-note">${esc(x.note)}</p>`:''}

@@ -429,13 +429,6 @@
       "outlet": "ねとらぼ",
       "title": "初リリースから28年、ついに出たAviUtl“2”で早速作ったのは……「センス良すぎるw」 粋な初作品に「悔しい、もう作られている」",
       "url": "https://nlab.itmedia.co.jp/cont/articles/3468102/"
-    },
-    {
-      "date": "記事",
-      "type": "Article",
-      "outlet": "note",
-      "title": "チームでのUE5＆VR＆デバイス開発でTGS2025に羽ばたくまでの道のりを書きたかった",
-      "url": "https://note.com/aritakelab/n/n4b5ee4a631eb"
     }
   ],
   "awards": {
@@ -491,7 +484,7 @@
         "award": "STUDENT GAMEJAM AWARD",
         "date": "2026/05/22",
         "project": "TORIMA HEADBANG",
-        "url": "https://bitsummit.org/%e3%80%8cbitsummit-punch%e3%80%8d%e3%82%a2%e3%83%af%e3%83%bc%e3%83%89%e5%8f%97%e8%b3%9e%e4%bd%9c%e5%93%81%e7%99%ba%e8%a1%a8%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-%e4%bd%b5%e3%81%9b%e3%81%a6/"
+        "url": "https://bitsummit.org/%e3%80%8cbitsummit-punch%e3%80%8d%e3%82%a2%e3%83%af%e3%83%bc%e3%83%89%e5%8f%97%e8%b3%9e%e4%bd%9c%e5%93%81%e7%99%ba%e8%a1%a8%e3%81%ae%e3%81%8a%e7%9f%9f%e3%81%9b-%e4%bd%b5%e3%81%9b%e3%81%a6/"
       },
       {
         "name": "Game Pit Tokyo 2026",
@@ -620,22 +613,27 @@
       "category": "Music / Beatbox",
       "name": "Fast as Faster (Beatbox)",
       "url": "https://youtu.be/uEZypOBXPps?si=Hy11fngPY6OVCaC9"
+    },
+    {
+      "category": "Article / note",
+      "name": "チームでのUE5＆VR＆デバイス開発でTGS2025に羽ばたくまでの道のりを書きたかった",
+      "url": "https://note.com/aritakelab/n/n4b5ee4a631eb"
+    },
+    {
+      "category": "Article / note",
+      "name": "チームでのUE5&VR&デバイス開発を活かしてBitSummit PUNCHでヘドバンしてたらTGS2026までブッ飛んだのでその軌跡を追いたかった",
+      "url": "https://note.com/aritakelab/n/n6b337c81b47a"
     }
   ],
-"services": [
+  "services": [
     {
       "title": "ゲーム・XR開発",
       "items": [
-        "Unity 6.3 LTS / Unreal Engine 5.4 を用いた開発",
-        "VR/AR（XR）コンテンツの開発（Meta Quest 3 / 2、STYLYなど）",
-        "ゲームのプロトタイプ制作、メインロジックの実装、企画段階からの伴走支援",
-        "Arduino（Uno R3 / Mega 2560）やAC位相制御を用いたファン・風覚提示デバイス、3Dプリント（Bambu A1 mini）を活用した物理インタラクションの設計・実装",
-        "大学院ではマルチチャネル風覚提示システム「GLIDE」の研究を通じて、風源の帰属や体感型インタラクションを構築",
-        "体感型VRフライトゲーム『ハヤツバサ』にて、Game Pit Tokyo 2026 総合1位、ゲームクリエイター甲子園2025 総合賞 佳作・NTTドコモ賞・中林寿文賞を受賞。東京ゲームショウ2025出展やテレビ番組出演（テレビ東京『いいｅｅｅｅｅパーク』、TOKYO MX1『野田クリの野望』）を経験",
-        "ヘッドバンギング操作のVRリズムアクションゲーム『TORIMA HEADBANG』にて、BitSummit Game Jam 2026 BitSummit Student Award受賞、BitSummit PUNCHおよび東京ゲームショウ2026（BitSummitブース）に出展",
-        "VRクッキングアクション『Grill N' Smash』（UE5）のプロジェクトリードを担当",
-        "インタラクティブデモ論文をSIGGRAPH Asia 2026 Emerging Technologies（クアラルンプール）およびIPSJ インタラクション2026にて発表・デモ展示",
-        "「こんなゲーム／体験を作りたい」「既存のゲームをVR化したい」「展示会・イベント用の体感デバイスを考えたい」などの相談に対応"
+        "Unity / Unreal Engine 5 を用いたゲーム・XRコンテンツ開発（Meta Quest 3 / 2、STYLYなど）",
+        "プロトタイプ制作・メインロジック実装から、Arduino・3Dプリントを用いた展示用体感デバイス構築まで対応",
+        "代表作『ハヤツバサ』（Game Pit Tokyo 2026 総合1位・ゲームクリエイター甲子園2025 受賞）、『TORIMA HEADBANG』（BitSummit STUDENT GAMEJAM AWARD）",
+        "研究『GLIDE』のSIGGRAPH Asia 2026採択・デモ展示の経験を活かした体験設計",
+        "「こんなゲーム／体験を作りたい」「既存作品をVR化したい」「展示用デバイスを作りたい」などの企画段階からの相談に対応"
       ]
     },
     {
@@ -689,7 +687,6 @@
   ],
   "personalActivities": [
     {
-      "status": "参加済み",
       "category": "Cosplay",
       "date": "2026/12/31",
       "event": "コミックマーケット109（C109・3日目）",
